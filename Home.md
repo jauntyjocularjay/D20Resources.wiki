@@ -1,68 +1,6 @@
 D20 Resources Preservation
 
 D20 Resources preservation is a porting over and update of the D20 Resources site. I want to keep it alive and keep it as a living project with future updates. I am converting the HTML files preserved in the [Internet Archive](https://web.archive.org/web/20260000000000*/http://www.d20resources.com/) with some changes to streamline organization and additions on a per-mythos basis.
-Table of Contents
-
-    [Basics](https://github.com/jauntyjocularjay/D20Resources/blob/master/Basics/Basics.md)
-    [Basic Classes](https://github.com/jauntyjocularjay/D20Resources/blob/master/Basics/Classes.md)
-    [Multiclassing](https://github.com/jauntyjocularjay/D20Resources/blob/master/Basics/Multiclassing.md)
-    [Skills](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md)
-    [Arcana](https://github.com/jauntyjocularjay/D20Resources/blob/master/Arcana/Arcana.md)
-        [Arcana Classes](https://github.com/jauntyjocularjay/D20Resources/blob/master/Arcana/ArcanaAdvClasses.md)
-        Occupations
-        Creatures
-        Organizations
-        Equipment
-        Prestige Classes
-        Feats
-        FX Items
-        Incantations
-        Psionics
-        Shadowkind
-        Spells
-    [Future](https://github.com/jauntyjocularjay/D20Resources/blob/master/Future/Future.md)
-        [Classes](https://github.com/jauntyjocularjay/D20Resources/blob/master/Future/Classes.md)
-        [Cybernetics](https://github.com/jauntyjocularjay/D20Resources/blob/master/Future/Cybernetics.md)
-        [Environments](https://github.com/jauntyjocularjay/D20Resources/blob/master/Future/Environments.md)
-        [Equipment](https://github.com/jauntyjocularjay/D20Resources/blob/master/Future/Equipment.md)
-        [Feats](https://github.com/jauntyjocularjay/D20Resources/blob/master/Future/Feats.md)
-        [Mecha](https://github.com/jauntyjocularjay/D20Resources/blob/master/Future/Mecha.md)
-        [Mutations](https://github.com/jauntyjocularjay/D20Resources/blob/master/Future/Mutations.md)
-        Progress Levels
-        [Robots](https://github.com/jauntyjocularjay/D20Resources/blob/master/Future/Robots.md)
-        Scientific Engineering
-        Starships
-        Starting Occupations
-        Traveler Science
-        Vehicles
-        Xenobiology
-    [Modern](https://github.com/jauntyjocularjay/D20Resources/blob/master/Modern/Modern.md)
-        Basics
-        [Classes](https://github.com/jauntyjocularjay/D20Resources/blob/master/Modern/ModernAdvClasses.md)
-        Combat
-        Condition Summary
-        Creature Types
-        Creatures
-        Environment & Hazards
-        Equipment
-        Feats
-        FX
-        FX Items
-        Ordinaries
-        Psionics
-        Reputation
-        Skills
-        Special Abilities
-        Starting Occupation
-        Vehicle Movement and Combat
-        Wealth
-    [Menaces](https://github.com/jauntyjocularjay/D20Resources/blob/master/Menaces/Menaces.md)
-        Buying Services
-        Feats
-        Menaces (List)
-    AliensVPredator
-        [Yautja - Predator](https://github.com/jauntyjocularjay/D20Resources/blob/master/AliensVPredator/Races/Yautja.md)
-    [Brendan's Note](https://github.com/jauntyjocularjay/D20Resources#brendans-note)
 
 Brendan's Note
 
