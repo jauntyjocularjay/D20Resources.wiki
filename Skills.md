@@ -2,12 +2,6 @@
 
 Skills are presented in alphabetical order, in the following format. Entries that do not apply to a particular skill are omitted in that skill's description.
 
-Skill Description Format
-
-    Skill Name Header
-    Key Ability Trained Only
-    armor penalty
-
 The skill name line and the line beneath it include the following information:
 
 Key Ability: The abbreviation for the ability whose modifier applies to the skill check. Exceptions: Speak Language and Read/Write Language have 'None' given as their key ability because the use of these skills never requires a check.
@@ -25,10 +19,10 @@ Special: Any particular notes that apply, such as whether a character can take 1
 Untrained: Any details about using a skill untrained. If this entry doesn't appear, it means the skill works the same even when used untrained, or that an untrained character can't make checks with this skill (true for skills that are designated 'Trained Only').
 
 Time: How much time it takes to make a check with this skill.
+
 Table of Contents
 
-    [Skills](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#skills)
-    [Skill Basics](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#skill-basics)
+    [Skill Basics](https://github.com/jauntyjocularjay/D20Resources/wiki/Skills.md#skill-basics)
         [Getting Skills](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#getting-skills)
         [Using Skills](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#using-skills)
         [Acquiring Skill Ranks](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#acquiring-skill-ranks)
