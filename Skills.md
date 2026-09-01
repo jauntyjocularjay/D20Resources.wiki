@@ -20,77 +20,6 @@ Untrained: Any details about using a skill untrained. If this entry doesn't appe
 
 Time: How much time it takes to make a check with this skill.
 
-Table of Contents
-* [text](#skill-basics)
-* [Getting Skills](#getting-skills)
-
-        [Using Skills](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#using-skills)
-        [Acquiring Skill Ranks](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#acquiring-skill-ranks)
-        [Skill Points per Level](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#skill-points-per-level)
-        [Skill Checks](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#skill-checks)
-        [Difficulty Class](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#difficulty-class)
-        [Opposed Checks](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#opposed-checks)
-        [Trying Again](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#trying-again)
-        [Untrained Skill Checks](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#untrained-skill-checks)
-        [Favorable and Unfavorable Conditions](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#favorable-and-unfavorable-conditions)
-        [Time and Skill Checks](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#time-and-skill-checks)
-        [Tools](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#tools)
-        [Checks without Rolls](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#checks-without-rolls)
-            [Taking 10](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#taking-10)
-            [Taking 20](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#taking-20)
-        [Aiding Another](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#aiding-another)
-        [Skill Synergy](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#skill-synergy)
-        [Ability Checks](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#ability-checks)
-        [Modifier Types and Stacking](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#modifier-types-and-stacking)
-    [Balance](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#balance)
-    [Bluff](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#bluff)
-    [Climb](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#climb)
-    [Concentration](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#concentration)
-    [Craft](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#craft)
-    [Craft Chemical](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#craft-chemical)
-    [Craft Electronic](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#craft-electronic)
-    [Craft Mechanical](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#craft-mechanical)
-    [Craft Pharmaceutical](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#craft-pharmaceutical)
-    [Craft Structural](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#craft-structural)
-    [Craft Visual Art](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#craft-visual-art)
-    [Craft Writing](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#craft-writing)
-    [Computer Use](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#computer-use)
-    [Decipher Script](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#decipher-script)
-    [Demolitions](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#demolitions)
-    [Diplomacy](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#diplomacy)
-    [Disable Device](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#disable-device)
-    [Disguise](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#disguise)
-    [Drive](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#drive)
-    [Escape Artist](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#escape-artist)
-    [Forgery](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#forgery)
-    [Gamble](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#gamble)
-    [Gather Information](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#gather-information)
-    [Handle Animal](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#handle-animal)
-    [Hide](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#hide)
-    [Intimidate](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#intimidate)
-    [Investigate](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#investigate)
-    [Jump](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#jump)
-    [Listen](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#listen)
-    [Move Silently](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#move-silently)
-    [Technology](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#technology)
-    [Navigate](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#navigate)
-    [Perform](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#perform)
-    [Pilot](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#pilot)
-    [Profession](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#profession)
-    [Read/Write Language](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#readwrite-language)
-    [Repair](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#repair)
-    [Research](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#research)
-    [Ride](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#ride)
-    [Search](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#search)
-    [Sense Motive](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#sense-motive)
-    [Sleight of Hand](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#sleight-of-hand)
-    [Speak Language](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#speak-language)
-    [Spot](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#spot)
-    [Survival](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#survival)
-    [Swim](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#swim)
-    [Treat Injury](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#treat-injury)
-    [Tumble](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#tumble)
-
 # Skill Basics
 
 ## Getting Skills
@@ -187,19 +116,19 @@ Whether retry is allowed depends on each skill's description.
 
 If you have 0 ranks, you can still attempt many skills.
 
-    Use normal check process.
-    You do not add skill ranks.
-    You still add ability and other applicable modifiers.
-    Some skills require training and cannot be used untrained.
+    * Use normal check process.
+    * You do not add skill ranks.
+    * You still add ability and other applicable modifiers.
+    * Some skills require training and cannot be used untrained.
 
 ## Favorable and Unfavorable Conditions
 
 The GM can represent circumstances by adjusting modifiers or DCs:
 
-    Give +2 circumstance bonus for helpful conditions.
-    Give -2 circumstance penalty for hindering conditions.
-    Reduce DC by 2 if the task is easier than normal.
-    Increase DC by 2 if the task is harder than normal.
+    * Give +2 circumstance bonus for helpful conditions.
+    * Give -2 circumstance penalty for hindering conditions.
+    * Reduce DC by 2 if the task is easier than normal.
+    * Increase DC by 2 if the task is harder than normal.
 
 Modifier changes and DC changes can yield similar math, but represent different fiction and constraints.
 
@@ -213,9 +142,9 @@ Using concentration-heavy skills in close combat can provoke attacks of opportun
 
 Some uses require tools.
 
-    Missing required tools: usually -4 penalty.
-    Improvised tools (if GM allows): often reduce penalty to -2.
-    Building improvised tools may take minutes to hours and can require checks.
+    * Missing required tools: usually -4 penalty.
+    * Improvised tools (if GM allows): often reduce penalty to -2.
+    * Building improvised tools may take minutes to hours and can require checks.
 
 ## Checks without Rolls
 
@@ -224,26 +153,26 @@ Taking 10
 
 If not threatened or distracted, a character can treat the d20 roll as 10.
 
-    Useful for routine tasks.
-    Usually not allowed when threatened/distracted.
-    Usually not allowed untrained (GM may allow exceptions for routine cases).
+    * Useful for routine tasks.
+    * Usually not allowed when threatened/distracted.
+    * Usually not allowed untrained (GM may allow exceptions for routine cases).
 
 Taking 20
 
 If there is enough time, no threats/distractions, and no penalty for failure, a character can treat the roll as 20.
 
-    Represents repeated attempts until success.
-    Takes 20x normal time.
+    * Represents repeated attempts until success.
+    * Takes 20x normal time.
 
 ## Aiding Another
 
 Characters can cooperate on one character's attempt.
 
-    Helper makes DC 10 check.
-    Success grants +2 circumstance bonus to the leader.
-    This is an attack action.
-    You cannot take 10 on aid another.
-    GM can cap number of helpers based on situation.
+    * Helper makes DC 10 check.
+    * Success grants +2 circumstance bonus to the leader.
+    * This is an attack action.
+    * You cannot take 10 on aid another.
+    * GM can cap number of helpers based on situation.
 
 ## Skill Synergy
 
@@ -270,12 +199,14 @@ Get noticed in a crowd 	Charisma
 
 Bonuses with the same specific type usually do not stack; use the best one.
 
-    Common exceptions that do stack: dodge bonuses, synergy bonuses, and some circumstance bonuses.
-    Circumstance bonuses stack only if they come from different circumstances.
-    Penalties generally stack.
-    Untyped bonuses stack with other bonuses.
+    * Common exceptions that do stack: dodge bonuses, synergy bonuses, and some circumstance bonuses.
+    * Circumstance bonuses stack only if they come from different circumstances.
+    * Penalties generally stack.
+    * Untyped bonuses stack with other bonuses.
 
 Common non-stacking bonus types include competence, cover, equipment, morale, natural armor, and size. Campaigns with supernatural effects may also include other non-stacking types such as deflection, enhancement, insight, luck, resistance, and sacred/profane.
+
+# Skill Definitions
 
 ## Balance
 
