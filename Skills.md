@@ -21,9 +21,9 @@ Untrained: Any details about using a skill untrained. If this entry doesn't appe
 Time: How much time it takes to make a check with this skill.
 
 Table of Contents
-* [text](https://github.com/jauntyjocularjay/D20Resources/wiki/Skills.md#skill-basics)
+* [text](#skill-basics)
+* [Getting Skills](#getting-skills)
 
-        [Getting Skills](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#getting-skills)
         [Using Skills](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#using-skills)
         [Acquiring Skill Ranks](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#acquiring-skill-ranks)
         [Skill Points per Level](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#skill-points-per-level)
