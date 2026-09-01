@@ -24,10 +24,10 @@ The skill name line and the line beneath it include the following information:
 
 At each level, a character gains skill points based on class and Intelligence modifier.
 
-* Class skill: 1 rank per skill point.
-* Cross-class skill: 1/2 rank per skill point.
-* Max class-skill rank: character level + 3.
-* Max cross-class rank: one-half the class-skill maximum.
+* **Class skill**: 1 rank per skill point.
+* **Cross-class skill**: 1/2 rank per skill point.
+* **Max class-skill rank**: character level + 3.
+* **Max cross-class rank**: one-half the class-skill maximum.
 
 ## Using Skills
 
@@ -35,9 +35,9 @@ At each level, a character gains skill points based on class and Intelligence mo
 
 **Skill modifier formula**: `skill ranks + key ability modifier + miscellaneous modifiers`
 
-* Skill ranks: Training invested in the skill.
-* Key ability modifier: Ability tied to that skill.
-* Miscellaneous modifiers: Feats, class features, armor/nonproficiency penalties, and situational effects.
+* **Skill ranks**: Training invested in the skill.
+* **Key ability modifier**: Ability tied to that skill.
+* **Miscellaneous modifiers**: Feats, class features, armor/nonproficiency penalties, and situational effects.
 
 Some skills can be used untrained; others require training.
 
@@ -45,19 +45,19 @@ Some skills can be used untrained; others require training.
 
 Ranks represent practice and training in a skill.
 
-* Typical range: 0 ranks up to the level-based maximum.
+* **Typical range**: 0 ranks up to the level-based maximum.
 * A 20th-level character can reach very high ranks in class skills.
 * The GM can limit what can be learned in specific campaign circumstances.
 
 ## Skill Points per Level
 
 Class 	1st Level Skill Points 	Higher Level Skill Points
-Strong 	(3 + Int modifier) x 4 	3 + Int modifier
-Fast 	(5 + Int modifier) x 4 	5 + Int modifier
-Tough 	(3 + Int modifier) x 4 	3 + Int modifier
-Smart 	(9 + Int modifier) x 4 	9 + Int modifier
-Dedicated 	(5 + Int modifier) x 4 	5 + Int modifier
-Charismatic 	(7 + Int modifier) x 4 	7 + Int modifier
+Strong 	`(3 + Int modifier) x 4` 	`3 + Int modifier`
+Fast 	`(5 + Int modifier) x 4` 	`5 + Int modifier`
+Tough 	`(3 + Int modifier) x 4` 	`3 + Int modifier`
+Smart 	`(9 + Int modifier) x 4` 	`9 + Int modifier`
+Dedicated 	`(5 + Int modifier) x 4` 	`5 + Int modifier`
+Charismatic 	`(7 + Int modifier) x 4` 	`7 + Int modifier`
 
 
 ## Skill Checks
@@ -203,9 +203,9 @@ Common non-stacking bonus types include competence, cover, equipment, morale, na
 
 ## Balance
 
-key ability: dex
+**key ability**: dex
 
-[armor penalty]
+**[armor penalty]**
 
 Check: The character can walk on a precarious surface. A successful check lets the character move at half speed along the surface as a move action. Failure means the character spends the move action keeping balance and does not move. Failure by 5 or more means the character falls.
 
@@ -216,29 +216,29 @@ Less than 2 in. wide 	20
 
 *Add +5 to DC if the narrow surface is slippery or angled; add +10 if both.
 
-Being Attacked While Balancing: While balancing, the character is flat-footed (loses Dexterity bonus to Defense) unless the character has 5 or more ranks in Balance. If the character takes damage, make a Balance check again to remain standing.
+**Being Attacked While Balancing**: While balancing, the character is flat-footed (loses Dexterity bonus to Defense) unless the character has 5 or more ranks in Balance. If the character takes damage, make a Balance check again to remain standing.
 
-Accelerated Movement: The character can move at full speed with a –5 penalty on the Balance check. Moving twice the character's speed requires two checks, one per move action. Charging across a precarious surface requires one Balance check at –5 per multiple of speed (or fraction thereof).
+**Accelerated Movement**: The character can move at full speed with a –5 penalty on the Balance check. Moving twice the character's speed requires two checks, one per move action. Charging across a precarious surface requires one Balance check at –5 per multiple of speed (or fraction thereof).
 
-Try Again?: A character can try to cross the same surface again if they fail, unless they fell.
+**Try Again?**: A character can try to cross the same surface again if they fail, unless they fell.
 
-Special: A character can take 10 when making a Balance check, but can't take 20. A character with the Focused feat gets a +2 bonus on all Balance checks.
+**Special**: A character can take 10 when making a Balance check, but can't take 20. A character with the Focused feat gets a +2 bonus on all Balance checks.
 
-Time: Balancing while moving half speed is a move action. Accelerated movement (full speed) is also a move action.
+**Time**: Balancing while moving half speed is a move action. Accelerated movement (full speed) is also a move action.
 
 ## Bluff
 
-key ability: cha
+**key ability**: cha
 
 You can use the Bluff skill to feint in starship combat.
 
-Check: With a successful Bluff check, you mislead another starship so that it can’t dodge your attack effectively. This check is opposed by the target pilot’s Sense Motive check. If you succeed, the next attack your starship makes against the target ignores its pilot’s Dexterity bonus to Defense (if it has one), thus lowering the target’s Defense score.
+**Check**:
 
-You cannot use this tactic against a starship that’s flying on autopilot.
+* With a successful Bluff check, you mislead another starship so that it can’t dodge your attack effectively. This check is opposed by the target pilot’s Sense Motive check. If you succeed, the next attack your starship makes against the target ignores its pilot’s Dexterity bonus to Defense (if it has one), thus lowering the target’s Defense score.
+* You cannot use this tactic against a starship that’s flying on autopilot.
+* Using Bluff as a feint in starship combat is an attack action.
 
-Using Bluff as a feint in starship combat is an attack action.
-
-Special: If you have the Starship Feint feat, you gain a +2 bonus on Bluff checks when using the skill to feint in starship combat.
+**Special**: If you have the Starship Feint feat, you gain a +2 bonus on Bluff checks when using the skill to feint in starship combat.
 
 ## Climb
 
@@ -246,7 +246,7 @@ key ability: str
 
 [armor penalty]
 
-Check: With each successful Climb check, the character can advance up, down, or across a slope, wall, or other steep incline (or even a ceiling with handholds). A slope is any incline less than 60 degrees; a wall is 60 degrees or steeper. A failed check means no progress; failure by 5 or more means the character falls from whatever height already attained (unless secured by a harness).
+**Check**: With each successful Climb check, the character can advance up, down, or across a slope, wall, or other steep incline (or even a ceiling with handholds). A slope is any incline less than 60 degrees; a wall is 60 degrees or steeper. A failed check means no progress; failure by 5 or more means the character falls from whatever height already attained (unless secured by a harness).
 
 The DC depends on conditions. If the climb is less than 10 feet, reduce the DC by 5.
 DC 	Example Wall, Surface, or Task
@@ -265,23 +265,23 @@ DC 	Example Wall, Surface, or Task
 
 Since the character can't move to avoid an attack, the character is flat-footed while climbing (loses Dexterity bonus to Defense). Any time the character takes damage while climbing, make a Climb check against the DC of the slope or wall. Failure means the character falls from current height and takes appropriate falling damage.
 
-Accelerated Climbing: The character can move full speed with a –5 penalty on the Climb check. Moving twice the character's speed requires two checks, one per move action.
+**Accelerated Climbing**: The character can move full speed with a –5 penalty on the Climb check. Moving twice the character's speed requires two checks, one per move action.
 
 Making Handholds and Footholds: A character can make handholds and footholds by pounding pitons into a wall. Doing so takes 1 minute per piton, and one piton is needed per 3 feet. A wall with pitons has DC 15.
 
 Catching Yourself When Falling: Make a Climb check (DC equal to wall's DC + 20) to catch yourself on a wall. A slope is easier (DC equal to slope's DC + 10).
 
-Try Again?: Can try again if not fallen.
+**Try Again?**: Can try again if not fallen.
 
-Special: A character can take 10 while climbing, but can't take 20. A character without climbing gear takes a –4 penalty on Climb checks. A character with the Athletic feat gets a +2 bonus on all Climb checks.
+**Special**: A character can take 10 while climbing, but can't take 20. A character without climbing gear takes a –4 penalty on Climb checks. A character with the Athletic feat gets a +2 bonus on all Climb checks.
 
-Time: Climbing at half speed is a full-round action. Moving one-quarter speed is a move action. Accelerated climbing at full speed is a full-round action.
+**Time**: Climbing at half speed is a full-round action. Moving one-quarter speed is a move action. Accelerated climbing at full speed is a full-round action.
 
 ## Concentration
 
-key ability: con
+**key ability**: con
 
-Check: A character makes a Concentration check whenever potentially distracted while engaged in some action requiring full attention. If the check succeeds, the character may continue with the action. If it fails, the action automatically fails and the action is wasted.
+**Check**: A character makes a Concentration check whenever potentially distracted while engaged in some action requiring full attention. If the check succeeds, the character may continue with the action. If it fails, the action automatically fails and the action is wasted.
 Distraction 	DC
 Damaged during the action 	10 + damage dealt
 Taking continuous damage during the action 	10 + half of last continuous damage dealt
@@ -293,17 +293,17 @@ Grappling or pinned 	20
 High wind with blinding rain or sleet 	5
 Wind-driven hail, dust, or debris 	10
 
-Try Again?: Yes, though a success doesn't cancel the effects of a previous failure, such as the disruption of an action being concentrated on.
+**Try Again?**: Yes, though a success doesn't cancel the effects of a previous failure, such as the disruption of an action being concentrated on.
 
-Special: A character can use Concentration to avoid attacks of opportunity when attempting a skill check that normally provokes them. The DC is 15. If the check succeeds, the character may attempt the action normally without incurring attacks of opportunity. If it fails, the related check automatically fails and no attacks of opportunity are provoked. This applies only to skill checks, not to movement or unarmed attacks.
+**Special**: A character can use Concentration to avoid attacks of opportunity when attempting a skill check that normally provokes them. The DC is 15. If the check succeeds, the character may attempt the action normally without incurring attacks of opportunity. If it fails, the related check automatically fails and no attacks of opportunity are provoked. This applies only to skill checks, not to movement or unarmed attacks.
 
 A character with the Focused feat gets a +2 bonus on all Concentration checks.
 
-Time: Making a Concentration check doesn't require an action; it is either a reaction (when attempted in response to a distraction) or part of another action.
+**Time**: Making a Concentration check doesn't require an action; it is either a reaction (when attempted in response to a distraction) or part of another action.
 
 ## Craft
 
-key ability: int
+**key ability**: int
 
 This skill encompasses several categories, each treated as a separate skill: Craft (chemical), Craft (electronic), Craft (mechanical), Craft (pharmaceutical), Craft (structural), Craft (visual art), and Craft (writing).
 
@@ -315,7 +315,7 @@ Generally, a character can take 10 when using a Craft skill to construct an obje
 
 ## Craft (Chemical)
 
-key ability: int
+**key ability**: int
 
 trained only
 
@@ -329,7 +329,7 @@ Concentrated (3d6/3d10) 	16 	30 	20 	1 hr.
 
 ¹ The dice in parentheses are typical contact damage/immersion damage per round.
 
-Explosives: Building an explosive from scratch is dangerous. If the Craft (chemical) check fails by more than 5, the compound goes off immediately, dealing half its intended damage to the builder and anyone in the burst radius. A successful check produces a solid material about the size of a brick. The compound does not include a fuse or detonator; connecting one requires a Demolitions check.
+**Explosives**: Building an explosive from scratch is dangerous. If the Craft (chemical) check fails by more than 5, the compound goes off immediately, dealing half its intended damage to the builder and anyone in the burst radius. A successful check produces a solid material about the size of a brick. The compound does not include a fuse or detonator; connecting one requires a Demolitions check.
 Type of Scratch-Built Explosive 	Purchase DC 	Craft DC 	Reflex DC 	Time
 Improvised (1d6/5 ft.)¹ 	6 	10 	10 	1 round
 Simple (2d6/5 ft.) 	12 	15 	12 	10 min.
@@ -340,7 +340,7 @@ Devastating (10d6/25 ft.) 	30 	35 	18 	24 hr.
 
 ¹ The figures in parentheses are typical damage/burst radius. Scratch-built explosives deal concussion damage.
 
-Poisonous Substances: Solid poisons are usually ingested. Liquid poisons are most effective when injected. Gaseous poisons are inhaled.
+**Poisonous Substances**: Solid poisons are usually ingested. Liquid poisons are most effective when injected. Gaseous poisons are inhaled.
 Poison 	Type 	Save DC 	Initial Damage 	Secondary Damage 	Purchase DC 	Restriction 	Craft DC 	Time
 Arsenic 	Ingested 	15 	1d4 Str 	2d4 Con 	9 	Res (+2) 	24 	4 hr.
 Atropine 	Injury 	13 	1d6 Dex 	1d6 Str 	3 	Res (+2) 	14 	1 hr.
@@ -369,13 +369,13 @@ VX nerve gas 	Inhaled 	22 	1d6 Con 	2d6 Con 	21 	Illegal (+4) 	42 	48 hr.
 
 ¹ Chloroform gives off vapor causing unconsciousness. Applying to an unwilling subject requires a successful grapple check and pin. n/a: Certain poisons must be obtained by extracting them from the creature.
 
-Special: A character without a chemical kit takes a –4 penalty on Craft (chemical) checks. A character with the Builder feat gets a +2 bonus on all Craft (chemical) checks.
+**Special**: A character without a chemical kit takes a –4 penalty on Craft (chemical) checks. A character with the Builder feat gets a +2 bonus on all Craft (chemical) checks.
 
 ## Craft (Electronic)
 
-key ability: int
+**key ability**: int
 
-trained only
+**trained only**
 
 This skill allows a character to build electronic equipment from scratch, such as audio and video equipment, timers and listening devices, or radios and communication devices.
 Type of Scratch-Built Electronics 	Purchase DC 	Craft DC 	Time
@@ -384,13 +384,13 @@ Moderate (radio direction finder, electronic lock) 	12 	20 	12 hr.
 Complex (cell phone) 	16 	25 	24 hr.
 Advanced (computer) 	22 	30 	60 hr.
 
-Special: A character without an electrical tool kit takes a –4 penalty on Craft (electronic) checks. A character with the Builder feat gets a +2 bonus on all Craft (electronic) checks.
+**Special**: A character without an electrical tool kit takes a –4 penalty on Craft (electronic) checks. A character with the Builder feat gets a +2 bonus on all Craft (electronic) checks.
 
 ## Craft (Mechanical)
 
-key ability: int
+**key ability**: int
 
-trained only
+**trained only**
 
 This skill allows a character to build mechanical devices from scratch, including engines and engine parts, weapons, armor, and other gadgets.
 Type of Scratch-Built Mechanical Device 	Purchase DC 	Craft DC 	Time
@@ -399,14 +399,13 @@ Moderate (engine component, light armor) 	12 	20 	12 hr.
 Complex (automobile engine, 9mm autoloader handgun) 	16 	25 	24 hr.
 Advanced (jet engine) 	20 	30 	60 hr.
 
-Special: A character without a mechanical tool kit takes a –4 penalty on Craft (mechanical) checks. A character with the Builder feat gets a +2 bonus on all Craft (mechanical) checks.
+**Special**: A character without a mechanical tool kit takes a –4 penalty on Craft (mechanical) checks. A character with the Builder feat gets a +2 bonus on all Craft (mechanical) checks.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Craft (Pharmaceutical)
+## Craft (Pharmaceutical)
 
-key ability: int
+**key ability**: int
 
-trained only
+**trained only**
 
 This skill allows a character to compound medicinal drugs to aid in recovery from treatable illnesses. A medicinal drug gives a +2 circumstance bonus on Fortitude saves made to resist the effects of a disease.
 Disease Fortitude Save DC 	Purchase DC 	Craft DC 	Time
@@ -415,11 +414,11 @@ Disease Fortitude Save DC 	Purchase DC 	Craft DC 	Time
 19–22 	15 	25 	6 hr.
 23 or higher 	20 	30 	12 hr.
 
-Special: A character without a pharmacist kit takes a –4 penalty on Craft (pharmaceutical) checks. A character with the Medical Expert feat gets a +2 bonus on all Craft (pharmaceutical) checks.
+**Special**: A character without a pharmacist kit takes a –4 penalty on Craft (pharmaceutical) checks. A character with the Medical Expert feat gets a +2 bonus on all Craft (pharmaceutical) checks.
 
 ## Craft (Structural)
 
-key ability: int
+**key ability**: int
 
 This skill allows a character to build wooden, concrete, or metal structures from scratch, including bookcases, desks, walls, and houses. It also includes handyman skills such as plumbing, painting, drywall, laying cement, and building cabinets.
 Type of Scratch-Built Structure 	Purchase DC 	Craft DC 	Time
@@ -428,11 +427,11 @@ Moderate (catapult, shed, house deck) 	10 	20 	24 hr.
 Complex (bunker, domed ceiling) 	15 	25 	60 hr.
 Advanced (house) 	20 	30 	600 hr.
 
-Special: A character without a mechanical tool kit takes a –4 penalty on Craft (structural) checks. A character with the Builder feat gets a +2 bonus on all Craft (structural) checks.
+**Special**: A character without a mechanical tool kit takes a –4 penalty on Craft (structural) checks. A character with the Builder feat gets a +2 bonus on all Craft (structural) checks.
 
 ## Craft (Visual Art)
 
-key ability: int
+**key ability**: int
 
 This skill allows a character to create paintings or drawings, take photographs, use a video camera, or in some other way create a work of visual art.
 
@@ -446,11 +445,11 @@ Skill Check Result 	Quality
 
 Creating a work of visual art requires at least a full-round action, but usually takes an hour, a day, or more, depending on scope.
 
-Special: A character with the Creative feat gets a +2 bonus on all Craft (visual art) checks.
+**Special**: A character with the Creative feat gets a +2 bonus on all Craft (visual art) checks.
 
 ## Craft (Writing)
 
-key ability: int
+**key ability**: int
 
 This skill allows a character to create short stories, novels, scripts and screenplays, newspaper articles and columns, and similar works of writing. No Wealth check is necessary to use this Craft skill.
 Skill Check Result 	Quality
@@ -462,7 +461,7 @@ Skill Check Result 	Quality
 
 Creating a work of writing requires at least 1 hour, but usually takes a day, a week, or more, depending on scope.
 
-Special: A character with the Creative feat gets a +2 bonus on all Craft (writing) checks. A character can take 20 (no raw materials are used up).
+**Special**: A character with the Creative feat gets a +2 bonus on all Craft (writing) checks. A character can take 20 (no raw materials are used up).
 
 ## Computer Use
 
