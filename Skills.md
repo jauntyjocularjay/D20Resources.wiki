@@ -92,6 +92,7 @@ Table of Contents
     [Tumble](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#tumble)
 
 Skill Basics
+
 Getting Skills
 
 At each level, a character gains skill points based on class and Intelligence modifier.
