@@ -39,9 +39,9 @@ Skill modifier formula:
 
 skill ranks + key ability modifier + miscellaneous modifiers
 
-    Skill ranks: Training invested in the skill.
-    Key ability modifier: Ability tied to that skill.
-    Miscellaneous modifiers: Feats, class features, armor/nonproficiency penalties, and situational effects.
+* Skill ranks: Training invested in the skill.
+* Key ability modifier: Ability tied to that skill.
+* Miscellaneous modifiers: Feats, class features, armor/nonproficiency penalties, and situational effects.
 
 Some skills can be used untrained; others require training.
 
@@ -150,26 +150,26 @@ When pressure and randomness are low, characters may use static outcomes.
 
 If not threatened or distracted, a character can treat the d20 roll as 10.
 
-    * Useful for routine tasks.
-    * Usually not allowed when threatened/distracted.
-    * Usually not allowed untrained (GM may allow exceptions for routine cases).
+* Useful for routine tasks.
+* Usually not allowed when threatened/distracted.
+* Usually not allowed untrained (GM may allow exceptions for routine cases).
 
 ### Taking 20
 
 If there is enough time, no threats/distractions, and no penalty for failure, a character can treat the roll as 20.
 
-    * Represents repeated attempts until success.
-    * Takes 20x normal time.
+* Represents repeated attempts until success.
+* Takes 20x normal time.
 
 ## Aiding Another
 
 Characters can cooperate on one character's attempt.
 
-    * Helper makes DC 10 check.
-    * Success grants +2 circumstance bonus to the leader.
-    * This is an attack action.
-    * You cannot take 10 on aid another.
-    * GM can cap number of helpers based on situation.
+* Helper makes DC 10 check.
+* Success grants +2 circumstance bonus to the leader.
+* This is an attack action.
+* You cannot take 10 on aid another.
+* GM can cap number of helpers based on situation.
 
 ## Skill Synergy
 
