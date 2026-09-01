@@ -1,5 +1,3 @@
-[Index](https://github.com/jauntyjocularjay/D20Resources/blob/master/readme.md) > [Skills](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md)
-
 Skills are presented in alphabetical order, in the following format. Entries that do not apply to a particular skill are omitted in that skill's description.
 
 The skill name line and the line beneath it include the following information:
@@ -26,13 +24,12 @@ Time: How much time it takes to make a check with this skill.
 
 At each level, a character gains skill points based on class and Intelligence modifier.
 
-    Class skill: 1 rank per skill point.
-    Cross-class skill: 1/2 rank per skill point.
-    Max class-skill rank: character level + 3.
-    Max cross-class rank: one-half the class-skill maximum.
+* Class skill: 1 rank per skill point.
+* Cross-class skill: 1/2 rank per skill point.
+* Max class-skill rank: character level + 3.
+* Max cross-class rank: one-half the class-skill maximum.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Using Skills
+## Using Skills
 
 Skill check formula:
 
@@ -52,10 +49,9 @@ Some skills can be used untrained; others require training.
 
 Ranks represent practice and training in a skill.
 
-    Typical range: 0 ranks up to the level-based maximum.
-    A 20th-level character can reach very high ranks in class skills.
-    The GM can limit what can be learned in specific campaign circumstances.
-
+* Typical range: 0 ranks up to the level-based maximum.
+* A 20th-level character can reach very high ranks in class skills.
+* The GM can limit what can be learned in specific campaign circumstances.
 
 ## Skill Points per Level
 
@@ -90,9 +86,9 @@ Nearly impossible (40) 	Track an expert target through severe conditions
 
 Some checks are opposed by another check result.
 
-    Example: Hide vs Spot.
-    On a tie: higher key ability score wins.
-    If still tied: roll again.
+* Example: Hide vs Spot.
+* On a tie: higher key ability score wins.
+* If still tied: roll again.
 
 Example opposed tasks:
 Task 	Skill 	Opposing Skill
@@ -108,27 +104,27 @@ Forge identity documents 	Forgery 	Forgery
 
 Whether retry is allowed depends on each skill's description.
 
-    Some skills can be retried freely.
-    Some have consequences that limit retries.
-    If failure has no penalty, taking 20 is usually possible.
+* Some skills can be retried freely.
+* Some have consequences that limit retries.
+* If failure has no penalty, taking 20 is usually possible.
 
 ## Untrained Skill Checks
 
 If you have 0 ranks, you can still attempt many skills.
 
-    * Use normal check process.
-    * You do not add skill ranks.
-    * You still add ability and other applicable modifiers.
-    * Some skills require training and cannot be used untrained.
+* Use normal check process.
+* You do not add skill ranks.
+* You still add ability and other applicable modifiers.
+* Some skills require training and cannot be used untrained.
 
 ## Favorable and Unfavorable Conditions
 
 The GM can represent circumstances by adjusting modifiers or DCs:
 
-    * Give +2 circumstance bonus for helpful conditions.
-    * Give -2 circumstance penalty for hindering conditions.
-    * Reduce DC by 2 if the task is easier than normal.
-    * Increase DC by 2 if the task is harder than normal.
+* Give +2 circumstance bonus for helpful conditions.
+* Give -2 circumstance penalty for hindering conditions.
+* Reduce DC by 2 if the task is easier than normal.
+* Increase DC by 2 if the task is harder than normal.
 
 Modifier changes and DC changes can yield similar math, but represent different fiction and constraints.
 
@@ -142,14 +138,15 @@ Using concentration-heavy skills in close combat can provoke attacks of opportun
 
 Some uses require tools.
 
-    * Missing required tools: usually -4 penalty.
-    * Improvised tools (if GM allows): often reduce penalty to -2.
-    * Building improvised tools may take minutes to hours and can require checks.
+* Missing required tools: usually -4 penalty.
+* Improvised tools (if GM allows): often reduce penalty to -2.
+* Building improvised tools may take minutes to hours and can require checks.
 
 ## Checks without Rolls
 
 When pressure and randomness are low, characters may use static outcomes.
-Taking 10
+
+### Taking 10
 
 If not threatened or distracted, a character can treat the d20 roll as 10.
 
@@ -157,7 +154,7 @@ If not threatened or distracted, a character can treat the d20 roll as 10.
     * Usually not allowed when threatened/distracted.
     * Usually not allowed untrained (GM may allow exceptions for routine cases).
 
-Taking 20
+### Taking 20
 
 If there is enough time, no threats/distractions, and no penalty for failure, a character can treat the roll as 20.
 
@@ -199,10 +196,10 @@ Get noticed in a crowd 	Charisma
 
 Bonuses with the same specific type usually do not stack; use the best one.
 
-    * Common exceptions that do stack: dodge bonuses, synergy bonuses, and some circumstance bonuses.
-    * Circumstance bonuses stack only if they come from different circumstances.
-    * Penalties generally stack.
-    * Untyped bonuses stack with other bonuses.
+* Common exceptions that do stack: dodge bonuses, synergy bonuses, and some circumstance bonuses.
+* Circumstance bonuses stack only if they come from different circumstances.
+* Penalties generally stack.
+* Untyped bonuses stack with other bonuses.
 
 Common non-stacking bonus types include competence, cover, equipment, morale, natural armor, and size. Campaigns with supernatural effects may also include other non-stacking types such as deflection, enhancement, insight, luck, resistance, and sacred/profane.
 
@@ -215,6 +212,7 @@ key ability: dex
 [armor penalty]
 
 Check: The character can walk on a precarious surface. A successful check lets the character move at half speed along the surface as a move action. Failure means the character spends the move action keeping balance and does not move. Failure by 5 or more means the character falls.
+
 Narrow Surface 	DC* 	Difficult Surface 	DC
 7–12 in. wide 	10 	Uneven or angled 	10
 2–6 in. wide 	15 	Slippery surface 	10
@@ -283,8 +281,7 @@ Special: A character can take 10 while climbing, but can't take 20. A character 
 
 Time: Climbing at half speed is a full-round action. Moving one-quarter speed is a move action. Accelerated climbing at full speed is a full-round action.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Concentration
+## Concentration
 
 key ability: con
 
@@ -308,8 +305,7 @@ A character with the Focused feat gets a +2 bonus on all Concentration checks.
 
 Time: Making a Concentration check doesn't require an action; it is either a reaction (when attempted in response to a distraction) or part of another action.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Craft
+## Craft
 
 key ability: int
 
@@ -321,8 +317,7 @@ To use Craft, first decide what the character is trying to make and consult the 
 
 Generally, a character can take 10 when using a Craft skill to construct an object, but can't take 20 (since doing so represents multiple attempts, and raw materials are used up after the first attempt). The exception is Craft (writing); a character can take 20 because no raw materials are used up.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Craft (Chemical)
+## Craft (Chemical)
 
 key ability: int
 
@@ -380,8 +375,7 @@ VX nerve gas 	Inhaled 	22 	1d6 Con 	2d6 Con 	21 	Illegal (+4) 	42 	48 hr.
 
 Special: A character without a chemical kit takes a –4 penalty on Craft (chemical) checks. A character with the Builder feat gets a +2 bonus on all Craft (chemical) checks.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Craft (Electronic)
+## Craft (Electronic)
 
 key ability: int
 
@@ -396,8 +390,7 @@ Advanced (computer) 	22 	30 	60 hr.
 
 Special: A character without an electrical tool kit takes a –4 penalty on Craft (electronic) checks. A character with the Builder feat gets a +2 bonus on all Craft (electronic) checks.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Craft (Mechanical)
+## Craft (Mechanical)
 
 key ability: int
 
@@ -428,8 +421,7 @@ Disease Fortitude Save DC 	Purchase DC 	Craft DC 	Time
 
 Special: A character without a pharmacist kit takes a –4 penalty on Craft (pharmaceutical) checks. A character with the Medical Expert feat gets a +2 bonus on all Craft (pharmaceutical) checks.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Craft (Structural)
+## Craft (Structural)
 
 key ability: int
 
@@ -442,8 +434,7 @@ Advanced (house) 	20 	30 	600 hr.
 
 Special: A character without a mechanical tool kit takes a –4 penalty on Craft (structural) checks. A character with the Builder feat gets a +2 bonus on all Craft (structural) checks.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Craft (Visual Art)
+## Craft (Visual Art)
 
 key ability: int
 
@@ -461,8 +452,7 @@ Creating a work of visual art requires at least a full-round action, but usually
 
 Special: A character with the Creative feat gets a +2 bonus on all Craft (visual art) checks.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Craft (Writing)
+## Craft (Writing)
 
 key ability: int
 
@@ -478,8 +468,7 @@ Creating a work of writing requires at least 1 hour, but usually takes a day, a 
 
 Special: A character with the Creative feat gets a +2 bonus on all Craft (writing) checks. A character can take 20 (no raw materials are used up).
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Computer Use
+## Computer Use
 
 key ability: int
 
@@ -499,8 +488,7 @@ Scramble/Unscramble Transmission: Computer Use can be used to scramble a transmi
 
 Time: Scrambling or unscrambling a transmission are all full-round actions. Conducting an active sensor scan or sending/jamming a transmission is a move action.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Decipher Script
+## Decipher Script
 
 trained only
 
@@ -516,8 +504,7 @@ Special: A character can take 10 when making a Decipher Script check, but can't 
 
 Time: Decipher Script takes 1 minute or more, depending on the complexity of the code.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Demolitions
+## Demolitions
 
 key ability: int
 
@@ -537,12 +524,12 @@ Special: A character can take 10 when using Demolitions, but can't take 20. A ch
 
 Time: Setting a detonator is usually a full-round action. Placing an explosive device takes 1 minute or more, depending on scope.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Diplomacy
+## Diplomacy
 
 key ability: cha
 
 Check: A character can change others' attitudes with a successful check. In negotiations, participants roll opposed Diplomacy checks to see who gains the advantage.
+
 Attitude 	Means 	Possible Actions
 Hostile 	Will take risks to hurt or avoid you 	Attack, interfere, berate, flee
 Unfriendly 	Wishes you ill 	Mislead, gossip, avoid, watch suspiciously, insult
@@ -568,8 +555,7 @@ Special: A character can take 10 when making a Diplomacy check, but can't take 2
 
 Time: Diplomacy is at least a full-round action. Some negotiations require a longer period.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Disable Device
+## Disable Device
 
 key ability: int
 
