@@ -317,7 +317,7 @@ Generally, a character can take 10 when using a Craft skill to construct an obje
 
 **key ability**: int
 
-trained only
+**trained only**
 
 This skill allows a character to mix chemicals to create acids, bases, explosives, and poisonous substances.
 
@@ -341,6 +341,8 @@ Devastating (10d6/25 ft.) 	30 	35 	18 	24 hr.
 ¹ The figures in parentheses are typical damage/burst radius. Scratch-built explosives deal concussion damage.
 
 **Poisonous Substances**: Solid poisons are usually ingested. Liquid poisons are most effective when injected. Gaseous poisons are inhaled.
+
+```
 Poison 	Type 	Save DC 	Initial Damage 	Secondary Damage 	Purchase DC 	Restriction 	Craft DC 	Time
 Arsenic 	Ingested 	15 	1d4 Str 	2d4 Con 	9 	Res (+2) 	24 	4 hr.
 Atropine 	Injury 	13 	1d6 Dex 	1d6 Str 	3 	Res (+2) 	14 	1 hr.
@@ -366,6 +368,8 @@ Scorpion/tarantula venom 	Injury 	11 	1d2 Str 	1d2 Str 	12 	Lic (+1) 	n/a 	n/a
 Strychnine 	Injury 	19 	1d3 Dex 	2d4 Con 	9 	Res (+2) 	23 	4 hr.
 Tear gas 	Inhaled 	15 	Nauseated 1d6 rounds 	— 	9 	Res (+2) 	21 	4 hr.
 VX nerve gas 	Inhaled 	22 	1d6 Con 	2d6 Con 	21 	Illegal (+4) 	42 	48 hr.
+```
+
 
 ¹ Chloroform gives off vapor causing unconsciousness. Applying to an unwilling subject requires a successful grapple check and pin. n/a: Certain poisons must be obtained by extracting them from the creature.
 
@@ -378,11 +382,14 @@ VX nerve gas 	Inhaled 	22 	1d6 Con 	2d6 Con 	21 	Illegal (+4) 	42 	48 hr.
 **trained only**
 
 This skill allows a character to build electronic equipment from scratch, such as audio and video equipment, timers and listening devices, or radios and communication devices.
+
+```
 Type of Scratch-Built Electronics 	Purchase DC 	Craft DC 	Time
 Simple (timer or detonator) 	8 	15 	1 hr.
 Moderate (radio direction finder, electronic lock) 	12 	20 	12 hr.
 Complex (cell phone) 	16 	25 	24 hr.
 Advanced (computer) 	22 	30 	60 hr.
+```
 
 **Special**: A character without an electrical tool kit takes a –4 penalty on Craft (electronic) checks. A character with the Builder feat gets a +2 bonus on all Craft (electronic) checks.
 
@@ -393,11 +400,14 @@ Advanced (computer) 	22 	30 	60 hr.
 **trained only**
 
 This skill allows a character to build mechanical devices from scratch, including engines and engine parts, weapons, armor, and other gadgets.
+
+```
 Type of Scratch-Built Mechanical Device 	Purchase DC 	Craft DC 	Time
 Simple (tripwire trap) 	5 	15 	1 hr.
 Moderate (engine component, light armor) 	12 	20 	12 hr.
 Complex (automobile engine, 9mm autoloader handgun) 	16 	25 	24 hr.
 Advanced (jet engine) 	20 	30 	60 hr.
+```
 
 **Special**: A character without a mechanical tool kit takes a –4 penalty on Craft (mechanical) checks. A character with the Builder feat gets a +2 bonus on all Craft (mechanical) checks.
 
@@ -408,11 +418,14 @@ Advanced (jet engine) 	20 	30 	60 hr.
 **trained only**
 
 This skill allows a character to compound medicinal drugs to aid in recovery from treatable illnesses. A medicinal drug gives a +2 circumstance bonus on Fortitude saves made to resist the effects of a disease.
+
+```
 Disease Fortitude Save DC 	Purchase DC 	Craft DC 	Time
 14 or lower 	5 	15 	1 hr.
 15–18 	10 	20 	3 hr.
 19–22 	15 	25 	6 hr.
 23 or higher 	20 	30 	12 hr.
+```
 
 **Special**: A character without a pharmacist kit takes a –4 penalty on Craft (pharmaceutical) checks. A character with the Medical Expert feat gets a +2 bonus on all Craft (pharmaceutical) checks.
 
@@ -421,11 +434,14 @@ Disease Fortitude Save DC 	Purchase DC 	Craft DC 	Time
 **key ability**: int
 
 This skill allows a character to build wooden, concrete, or metal structures from scratch, including bookcases, desks, walls, and houses. It also includes handyman skills such as plumbing, painting, drywall, laying cement, and building cabinets.
+
+```
 Type of Scratch-Built Structure 	Purchase DC 	Craft DC 	Time
 Simple (bookcase, false wall) 	5 	15 	12 hr.
 Moderate (catapult, shed, house deck) 	10 	20 	24 hr.
 Complex (bunker, domed ceiling) 	15 	25 	60 hr.
 Advanced (house) 	20 	30 	600 hr.
+```
 
 **Special**: A character without a mechanical tool kit takes a –4 penalty on Craft (structural) checks. A character with the Builder feat gets a +2 bonus on all Craft (structural) checks.
 
@@ -436,12 +452,15 @@ Advanced (house) 	20 	30 	600 hr.
 This skill allows a character to create paintings or drawings, take photographs, use a video camera, or in some other way create a work of visual art.
 
 When attempting to create a work of visual art, make a Craft (visual art) check; the result determines the quality of the work. Unless the effort is particularly elaborate or requires an expensive piece of equipment, the basic components have a purchase DC of 5.
+
+```
 Skill Check Result 	Quality
 9 or lower 	Untalented amateur
 10–19 	Talented amateur
 20–24 	Professional
 25–30 	Expert
 31 or higher 	Master
+```
 
 Creating a work of visual art requires at least a full-round action, but usually takes an hour, a day, or more, depending on scope.
 
@@ -452,12 +471,15 @@ Creating a work of visual art requires at least a full-round action, but usually
 **key ability**: int
 
 This skill allows a character to create short stories, novels, scripts and screenplays, newspaper articles and columns, and similar works of writing. No Wealth check is necessary to use this Craft skill.
+
+```
 Skill Check Result 	Quality
 9 or lower 	Untalented amateur
 10–19 	Talented amateur
 20–24 	Professional
 25–30 	Expert
 31 or higher 	Master
+```
 
 Creating a work of writing requires at least 1 hour, but usually takes a day, a week, or more, depending on scope.
 
@@ -465,66 +487,67 @@ Creating a work of writing requires at least 1 hour, but usually takes a day, a 
 
 ## Computer Use
 
-key ability: int
+**key ability**: int
 
 In addition to all the standard uses, this skill can be used to operate shipboard sensors as well as send, jam, scramble, and unscramble transmissions sent through space or across dimensions.
 
-Check: The following applications of the Computer Use skill can be used untrained:
+**Check**: The following applications of the Computer Use skill can be used untrained:
 
-Conduct Active Sensor Scan: Using a starship’s sensors to analyze another ship or object in sensory range requires a Computer Use check (DC 15). An active sensor scan conducted over a vast distance (for example, across a star system) or subjected to some form of disturbance (such as interference from a solar flare) applies a –5 or higher penalty on the check.
+**Conduct Active Sensor Scan**: Using a starship’s sensors to analyze another ship or object in sensory range requires a Computer Use check (DC 15). An active sensor scan conducted over a vast distance (for example, across a star system) or subjected to some form of disturbance (such as interference from a solar flare) applies a –5 or higher penalty on the check.
 
-Send Transmission: Routine communications (hailing a nearby ship, using a subspace or dimensional transceiver, and so on) are accomplished with a Computer Use check (DC 10). Communications sent over incredibly long distances (such as between star systems) are subject to distortion; correcting that distortion to ensure a message reaches its intended destination requires a successful Computer Use check (DC 20).
+**Send Transmission**: Routine communications (hailing a nearby ship, using a subspace or dimensional transceiver, and so on) are accomplished with a Computer Use check (DC 10). Communications sent over incredibly long distances (such as between star systems) are subject to distortion; correcting that distortion to ensure a message reaches its intended destination requires a successful Computer Use check (DC 20).
 
 The following applications of the Computer Use skill can’t be used untrained:
 
-Jam Transmission: This skill can be used to prevent a ship or facility from receiving an incoming transmission. An opposed Computer Use check between the individual receiving the message and the individual attempting to jam the message determines whether or not the message gets through. If an unmanned computer receives the transmission, jamming the transmission requires a Computer Use check (DC 15).
+**Jam Transmission**: This skill can be used to prevent a ship or facility from receiving an incoming transmission. An opposed Computer Use check between the individual receiving the message and the individual attempting to jam the message determines whether or not the message gets through. If an unmanned computer receives the transmission, jamming the transmission requires a Computer Use check (DC 15).
 
-Scramble/Unscramble Transmission: Computer Use can be used to scramble a transmission. This is done with an opposed Computer Use check between the individual sending the message and anyone attempting to intercept or unscramble it.
+**Scramble/Unscramble Transmission**: Computer Use can be used to scramble a transmission. This is done with an opposed Computer Use check between the individual sending the message and anyone attempting to intercept or unscramble it.
 
-Time: Scrambling or unscrambling a transmission are all full-round actions. Conducting an active sensor scan or sending/jamming a transmission is a move action.
+**Time**: Scrambling or unscrambling a transmission are all full-round actions. Conducting an active sensor scan or sending/jamming a transmission is a move action.
 
 ## Decipher Script
 
-trained only
+**trained only**
 
-key ability: int
+**key ability**: int
 
-Check: A character can decipher writing in an ancient language or in code, or interpret the meaning of an incomplete text. The base DC is 20 for the simplest messages, 25 for standard codes, and 30 or higher for intricate or complex codes or exotic messages. Helpful texts or computer programs can provide a circumstance bonus (usually +2) on the check.
+**Check**: A character can decipher writing in an ancient language or in code, or interpret the meaning of an incomplete text. The base DC is 20 for the simplest messages, 25 for standard codes, and 30 or higher for intricate or complex codes or exotic messages. Helpful texts or computer programs can provide a circumstance bonus (usually +2) on the check.
 
 If the check succeeds, the character understands the general content of the text, reading about one page in 1 minute. If the check fails, the GM makes a Wisdom check (DC 10) to see if the character avoids drawing a false conclusion. The GM secretly makes both rolls.
 
-Try Again?: No, unless conditions change or new information is uncovered.
+**Try Again?**: No, unless conditions change or new information is uncovered.
 
-Special: A character can take 10 when making a Decipher Script check, but can't take 20. A character with the Studious feat gets a +2 bonus on all Decipher Script checks.
+**Special**: A character can take 10 when making a Decipher Script check, but can't take 20. A character with the Studious feat gets a +2 bonus on all Decipher Script checks.
 
-Time: Decipher Script takes 1 minute or more, depending on the complexity of the code.
+**Time**: Decipher Script takes 1 minute or more, depending on the complexity of the code.
 
 ## Demolitions
 
-key ability: int
+**key ability**: int
 
-trained only
+**trained only**
 
-Check: Setting a simple explosive to blow up at a certain spot doesn't require a check, but connecting and setting a detonator does. Also, placing an explosive for maximum effect against a structure calls for a check, as does disarming an explosive device.
+**Check**: Setting a simple explosive to blow up at a certain spot doesn't require a check, but connecting and setting a detonator does. Also, placing an explosive for maximum effect against a structure calls for a check, as does disarming an explosive device.
 
-Set Detonator: Most explosives require a detonator. Connecting one requires a Demolitions check (DC 10). Failure means the explosive fails to go off as planned; failure by 10 or more means the explosive goes off immediately. A character can make an explosive difficult to disarm by choosing the disarm DC (must be higher than 10) before making the set check. The character's DC to set the detonator equals the chosen disarm DC.
+**Set Detonator**: Most explosives require a detonator. Connecting one requires a Demolitions check (DC 10). Failure means the explosive fails to go off as planned; failure by 10 or more means the explosive goes off immediately. A character can make an explosive difficult to disarm by choosing the disarm DC (must be higher than 10) before making the set check. The character's DC to set the detonator equals the chosen disarm DC.
 
-Place Explosive Device: Carefully placing an explosive against a fixed structure maximizes damage. The GM makes the check secretly. On a result of 15 or higher, the explosive deals double damage to the structure. On 25 or higher, it deals triple damage. In all cases, it deals normal damage to all other targets within burst radius.
+**Place Explosive Device**: Carefully placing an explosive against a fixed structure maximizes damage. The GM makes the check secretly. On a result of 15 or higher, the explosive deals double damage to the structure. On 25 or higher, it deals triple damage. In all cases, it deals normal damage to all other targets within burst radius.
 
-Disarm Explosive Device: Disarming a set explosive requires a Demolitions check. The DC is usually 10 (or higher if the setter chose a higher disarm DC). If the check fails, the explosive is not disarmed. If it fails by more than 5, the explosive goes off.
+**Disarm Explosive Device**: Disarming a set explosive requires a Demolitions check. The DC is usually 10 (or higher if the setter chose a higher disarm DC). If the check fails, the explosive is not disarmed. If it fails by more than 5, the explosive goes off.
 
-Try Again?: A character can try to disarm an explosive again if the first attempt fails (and the explosive doesn't go off).
+**Try Again?**: A character can try to disarm an explosive again if the first attempt fails (and the explosive doesn't go off).
 
-Special: A character can take 10 when using Demolitions, but can't take 20. A character with the Cautious feat and at least 1 rank in this skill gets a +2 bonus on all Demolitions checks. A character without a demolitions kit takes a –4 penalty on Demolitions checks. Making an explosive requires the Craft (chemical) skill.
+**Special**: A character can take 10 when using Demolitions, but can't take 20. A character with the Cautious feat and at least 1 rank in this skill gets a +2 bonus on all Demolitions checks. A character without a demolitions kit takes a –4 penalty on Demolitions checks. Making an explosive requires the Craft (chemical) skill.
 
-Time: Setting a detonator is usually a full-round action. Placing an explosive device takes 1 minute or more, depending on scope.
+**Time**: Setting a detonator is usually a full-round action. Placing an explosive device takes 1 minute or more, depending on scope.
 
 ## Diplomacy
 
-key ability: cha
+**key ability**: cha
 
-Check: A character can change others' attitudes with a successful check. In negotiations, participants roll opposed Diplomacy checks to see who gains the advantage.
+**Check**: A character can change others' attitudes with a successful check. In negotiations, participants roll opposed Diplomacy checks to see who gains the advantage.
 
+```
 Attitude 	Means 	Possible Actions
 Hostile 	Will take risks to hurt or avoid you 	Attack, interfere, berate, flee
 Unfriendly 	Wishes you ill 	Mislead, gossip, avoid, watch suspiciously, insult
@@ -536,97 +559,112 @@ Hostile 	19 or less 	20 	25 	35 	45
 Unfriendly 	4 or less 	5 	15 	25 	35
 Indifferent 	— 	0 or less 	1 	15 	25
 Friendly 	— 	— 	0 or less 	1 	15
+```
 
-Bribery and Diplomacy: Bribery requires two willing participants. If the check succeeds, the character gains a +2 bonus on the Diplomacy check, plus +1 for every point the purchase DC is beaten (maximum +10 total).
+**Bribery and Diplomacy**: Bribery requires two willing participants. If the check succeeds, the character gains a +2 bonus on the Diplomacy check, plus +1 for every point the purchase DC is beaten (maximum +10 total).
+
+```
 Bribe Target 	Purchase DC
 Bouncer 	6
 Bureaucrat 	10
 Informant 	7
 Police officer 	10
+```
 
-Try Again?: Generally no. If the initial check fails, the other character has likely become more committed to their position.
+**Try Again?**: Generally no. If the initial check fails, the other character has likely become more committed to their position.
 
-Special: A character can take 10 when making a Diplomacy check, but can't take 20. A character with the Trustworthy feat gets a +2 bonus on all Diplomacy checks.
+**Special**: A character can take 10 when making a Diplomacy check, but can't take 20. A character with the Trustworthy feat gets a +2 bonus on all Diplomacy checks.
 
-Time: Diplomacy is at least a full-round action. Some negotiations require a longer period.
+**Time**: Diplomacy is at least a full-round action. Some negotiations require a longer period.
 
 ## Disable Device
 
-key ability: int
+**key ability**: int
 
 You can use this skill to disable a robot or external cybernetic attachment.
 
-Check: Disabling a robot is a full-round action and requires a successful Disable Device check (DC 30). The robot must be pinned before the check can be made.
+**Check**: Disabling a robot is a full-round action and requires a successful Disable Device check (DC 30). The robot must be pinned before the check can be made.
 
 Disabling an external cybernetic attachment is a full-round action and requires a successful Disable Device check (DC 30). The creature to which the cybernetic unit is attached must be pinned before the check can be made. You cannot disable internal cybernetic attachments.
 
-Special: A disabled robot or disabled external cybernetic attachment can be re-enabled with a successful Repair check (see Repair).
+**Special**: A disabled robot or disabled external cybernetic attachment can be re-enabled with a successful Repair check (see Repair).
 
 ## Disguise
 
-key ability: Cha
+**key ability**: Cha
 
-Check: A character's Disguise check result determines how good the disguise is, opposed by others' Spot checks. If the character doesn't draw attention, others don't get to make Spot checks. If suspicious, those people may make a Spot check.
+**Check**: A character's Disguise check result determines how good the disguise is, opposed by others' Spot checks. If the character doesn't draw attention, others don't get to make Spot checks. If suspicious, those people may make a Spot check.
+
+```
 Disguise 	Modifier
 Minor details only 	+5
 Appropriate uniform or costume 	+2
 Disguised as different sex 	–2
 Disguised as different age category 	–2 per step
+```
 
 If impersonating a particular individual, those who know that person get to make Spot checks with a bonus based on familiarity.
+
+```
 Familiarity 	Bonus
 Recognizes on sight 	+4
 Friend or associate 	+6
 Close friend 	+8
 Intimate 	+10
+```
 
 An individual usually makes a Spot check to detect a disguise immediately upon meeting the character and each hour thereafter.
 
-Try Again?: No, though the character can assume the same disguise again at a later time. If others saw through the previous disguise, they are automatically treated as suspicious.
+**Try Again?**: No, though the character can assume the same disguise again at a later time. If others saw through the previous disguise, they are automatically treated as suspicious.
 
-Special: A character can take 10 or take 20 when establishing a disguise. A character without a disguise kit takes a –4 penalty on Disguise checks. A character with the Deceptive feat gets a +2 bonus on all Disguise checks. A character can help someone else create a disguise, treating it as an aid another attempt.
+**Special**: A character can take 10 or take 20 when establishing a disguise. A character without a disguise kit takes a –4 penalty on Disguise checks. A character with the Deceptive feat gets a +2 bonus on all Disguise checks. A character can help someone else create a disguise, treating it as an aid another attempt.
 
-Time: A Disguise check requires 1d4 × 10 minutes of preparation.
+**Time**: A Disguise check requires 1d4 × 10 minutes of preparation.
 
 ## Drive
 
-key ability: dex
+**key ability**: dex
 
-Check: Routine driving tasks don't require a skill check. Make a check only when some unusual circumstance exists (such as inclement weather or an icy surface), or when the character is driving in a dramatic situation (being chased or attacked, or trying to reach a destination in limited time). See Driving a Vehicle for more details.
+**Check**: Routine driving tasks don't require a skill check. Make a check only when some unusual circumstance exists (such as inclement weather or an icy surface), or when the character is driving in a dramatic situation (being chased or attacked, or trying to reach a destination in limited time). See Driving a Vehicle for more details.
 
-Try Again?: Most driving checks have consequences for failure that make trying again impossible.
+**Try Again?**: Most driving checks have consequences for failure that make trying again impossible.
 
-Special: A character can take 10 when driving, but can't take 20. A character with the Vehicle Expert feat gets a +2 bonus on all Drive checks. There is no penalty for operating a general-purpose motor vehicle. Other types of motor vehicles (heavy wheeled, powerboat, sailboat, ship, and tracked) require the corresponding Surface Vehicle Operation feat, or the character takes a –4 penalty on Drive checks.
+**Special**: A character can take 10 when driving, but can't take 20. A character with the Vehicle Expert feat gets a +2 bonus on all Drive checks. There is no penalty for operating a general-purpose motor vehicle. Other types of motor vehicles (heavy wheeled, powerboat, sailboat, ship, and tracked) require the corresponding Surface Vehicle Operation feat, or the character takes a –4 penalty on Drive checks.
 
-Time: A Drive check is a move action.
+**Time**: A Drive check is a move action.
 
 ## Escape Artist
 
-key ability: dex
+**key ability**: dex
 
-armor penalty
+**armor penalty**
 
-Check: Make a check to escape from restraints or to squeeze through a tight space.
+**Check**: Make a check to escape from restraints or to squeeze through a tight space.
+
+```
 Restraint 	DC
 Ropes 	Opponent's Dex check + 20
 Net 	20
 Handcuffs 	35
 Tight space 	30
 Grappler 	Opponent's grapple check
+```
 
 For ropes, the character's Escape Artist check is opposed by the Dexterity check of the opponent who tied the bonds. Since it's easier to tie someone up than to escape, the opponent gets a +20 bonus. For a tight space, a check is only called for if the character's head fits but their shoulders don't. A character can't fit through a space their head doesn't fit through. A character can make an Escape Artist check opposed by an opponent's grapple check to get out of a grapple or out of a pin.
 
-Try Again?: A character can make another check after a failed check when squeezing through a tight space. When escaping from bonds, restraints, or a grappler, retrying is generally not allowed.
+**Try Again?**: A character can make another check after a failed check when squeezing through a tight space. When escaping from bonds, restraints, or a grappler, retrying is generally not allowed.
 
-Special: A character can take 10 on an Escape Artist check. A character can take 20 to escape from ropes or bindings but not from a net, tight space, or grappler. A character with the Nimble feat gets a +2 bonus on all Escape Artist checks.
+**Special**: A character can take 10 on an Escape Artist check. A character can take 20 to escape from ropes or bindings but not from a net, tight space, or grappler. A character with the Nimble feat gets a +2 bonus on all Escape Artist checks.
 
-Time: Escaping from ropes, handcuffs, or other restraints (except a grappler) requires 1 minute. Escaping a net is a full-round action. Squeezing through a tight space takes time depending on the distance.
+**Time**: Escaping from ropes, handcuffs, or other restraints (except a grappler) requires 1 minute. Escaping a net is a full-round action. Squeezing through a tight space takes time depending on the distance.
 
 ## Forgery
 
-key ability: int
+**key ability**: int
 
-Check: Forgery requires materials appropriate to the document being forged, and some time. The character needs to have seen a similar document before.
+**Check**: Forgery requires materials appropriate to the document being forged, and some time. The character needs to have seen a similar document before.
+
+```
 Document Type 	Check Modifier 	Time
 Simple (typed letter, business card) 	+0 	10 min.
 Moderate (letterhead, business form) 	–2 	20 min.
@@ -639,55 +677,65 @@ Fairly familiar (seen for several minutes) 	+0
 Quite familiar (on hand, or studied at leisure) 	+4
 Forger has produced other documents of same type 	+4
 Document includes specific signature 	–4
+```
 
 The GM makes the character's check secretly. The Forgery skill is also used to detect someone else's forgery; the result of the original Forgery check is opposed by the examiner's Forgery check.
+
+```
 Condition 	Examiner's Check Modifier
 Type of document unknown to examiner 	–4
 Type of document somewhat known 	–2
 Type of document well known 	+0
 Document is put through additional tests¹ 	+4
 Examiner only casually reviews the document¹ 	–2
+```
 
 ¹ Cumulative with one of the first three conditions.
 
-Try Again?: No, since the forger isn't sure of the quality of the original forgery.
+**Try Again?**: No, since the forger isn't sure of the quality of the original forgery.
 
-Special: To forge documents and detect forgeries, one must be able to read and write the language in question. A character can take 10 when making a Forgery check, but can't take 20. A character with the Meticulous feat gets a +2 bonus on all Forgery checks. A character without a forgery kit takes a –4 penalty on Forgery checks.
+**Special**: To forge documents and detect forgeries, one must be able to read and write the language in question. A character can take 10 when making a Forgery check, but can't take 20. A character with the Meticulous feat gets a +2 bonus on all Forgery checks. A character without a forgery kit takes a –4 penalty on Forgery checks.
 
-Time: Forging a short, simple document takes about 1 minute. Longer or more complex documents take 1d4 minutes per page or longer.
+**Time**: Forging a short, simple document takes about 1 minute. Longer or more complex documents take 1d4 minutes per page or longer.
 
 ## Gamble
 
-key ability: wis
+**key ability**: wis
 
-Check: To join or start a game, a character must first pay a stake. The character sets the purchase DC of the stake if starting the game, or the GM sets it if joining. Stakes run from penny-ante (purchase DC 4) to astronomical (purchase DC 24). A character cannot take 20 when purchasing a stake.
+**Check**: To join or start a game, a character must first pay a stake. The character sets the purchase DC of the stake if starting the game, or the GM sets it if joining. Stakes run from penny-ante (purchase DC 4) to astronomical (purchase DC 24). A character cannot take 20 when purchasing a stake.
 
 If the stake is within the character's means (equal to or less than their Wealth bonus), the character stands no chance of winning any significant amount. If the stake is higher than the character's Wealth bonus, the character gets a +1 bonus on their Gamble check for every point the purchase DC exceeds their Wealth bonus.
 
 The character's Gamble check is opposed by the Gamble checks of all other participants. (If playing at a casino, assume the house has a Gamble skill modifier equal to the stake purchase DC.) If the character beats all other participants, they win and gain an increase to their Wealth bonus.
+
+```
 Check Result Difference 	Wealth Bonus Increase
-1–9 	+1
-10–19 	+2
-20–29 	+3
-30–39 	+4
-40 or more 	+5
+1–9 				+1
+10–19 				+2
+20–29 				+3
+30–39 				+4
+40 or more 			+5
+```
 
-Try Again?: No, unless the character wants to put up another stake.
+**Try Again?**: No, unless the character wants to put up another stake.
 
-Special: A character can't take 10 or take 20 when making a Gamble check. A character with the Confident feat gets a +2 bonus on all Gamble checks.
+**Special**: A character can't take 10 or take 20 when making a Gamble check. A character with the Confident feat gets a +2 bonus on all Gamble checks.
 
-Time: A Gamble check requires 1 hour.
+**Time**: A Gamble check requires 1 hour.
 
 ## Gather Information
 
-key ability: cha
+**key ability**: cha
 
-Check: By succeeding at a skill check (DC 10) and spending 1d4+1 hours passing out money and buying drinks, a character can get a feel for the major news items in a neighborhood. The higher the check result, the better the information. If the situation doesn't require the expenditure of money, no Wealth check is necessary.
+**Check**: By succeeding at a skill check (DC 10) and spending 1d4+1 hours passing out money and buying drinks, a character can get a feel for the major news items in a neighborhood. The higher the check result, the better the information. If the situation doesn't require the expenditure of money, no Wealth check is necessary.
+
+```
 Type of Information 	DC 	Purchase DC
 General 	10 	5
 Specific 	15 	10
 Restricted 	20 	15
 Protected 	25 	20
+```
 
 General information concerns local happenings, rumors, and gossip. Specific information usually relates to a particular question. Restricted information includes facts not generally known. Protected information is even harder to come by and might involve danger for those asking or providing the answer.
 
