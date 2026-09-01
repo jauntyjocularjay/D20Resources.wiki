@@ -567,8 +567,7 @@ Disabling an external cybernetic attachment is a full-round action and requires 
 
 Special: A disabled robot or disabled external cybernetic attachment can be re-enabled with a successful Repair check (see Repair).
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Disguise
+## Disguise
 
 key ability: Cha
 
@@ -594,8 +593,7 @@ Special: A character can take 10 or take 20 when establishing a disguise. A char
 
 Time: A Disguise check requires 1d4 × 10 minutes of preparation.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Drive
+## Drive
 
 key ability: dex
 
@@ -607,8 +605,7 @@ Special: A character can take 10 when driving, but can't take 20. A character wi
 
 Time: A Drive check is a move action.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Escape Artist
+## Escape Artist
 
 key ability: dex
 
@@ -630,8 +627,7 @@ Special: A character can take 10 on an Escape Artist check. A character can take
 
 Time: Escaping from ropes, handcuffs, or other restraints (except a grappler) requires 1 minute. Escaping a net is a full-round action. Squeezing through a tight space takes time depending on the distance.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Forgery
+## Forgery
 
 key ability: int
 
@@ -665,8 +661,7 @@ Special: To forge documents and detect forgeries, one must be able to read and w
 
 Time: Forging a short, simple document takes about 1 minute. Longer or more complex documents take 1d4 minutes per page or longer.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Gamble
+## Gamble
 
 key ability: wis
 
@@ -688,8 +683,7 @@ Special: A character can't take 10 or take 20 when making a Gamble check. A char
 
 Time: A Gamble check requires 1 hour.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Gather Information
+## Gather Information
 
 key ability: cha
 
@@ -710,8 +704,7 @@ Special: A character can take 10 when making a Gather Information check, but can
 
 Time: A Gather Information check takes 1d4+1 hours.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Handle Animal
+## Handle Animal
 
 key ability: cha
 
@@ -734,28 +727,28 @@ The character can teach an animal to obey only that character. Any other person 
 
 Possible tricks include, but are not limited to:
 
-    Attack (DC 20): The animal attacks apparent enemies. The character may point to a particular enemy to direct it. Teaching an animal to attack all creature types (including unusual ones) counts as two tricks.
-    Come (DC 15): The animal comes to the character, even if it normally would not.
-    Defend (DC 20): The animal defends the character (or is ready to defend if no threat is present). Can be directed to defend a specific other character.
-    Down (DC 15): The animal breaks off from combat or otherwise backs down.
-    Fetch (DC 15): The animal goes and gets something. Must point out a specific object, or the animal fetches a random object.
-    Guard (DC 20): The animal stays in place and prevents others from approaching.
-    Heel (DC 15): The animal follows the character closely, even to places where it normally wouldn't go.
-    Perform (DC 15): The animal does a variety of simple tricks such as sitting up, rolling over, and so on.
-    Seek (DC 15): The animal moves into an area and searches for something of interest, stopping and indicating the first thing of interest it finds. To understand it's looking for a specific object, the animal must make an Intelligence check (DC 10).
-    Stay (DC 15): The animal stays in place waiting for the character to return. It does not challenge other creatures that come by, though it still defends itself if needed.
-    Track (DC 20): The animal tracks the scent presented to it.
-    Work (DC 15): The animal pulls or pushes a medium or heavy load.
+* Attack (DC 20): The animal attacks apparent enemies. The character may point to a particular enemy to direct it. Teaching an animal to attack all creature types (including unusual ones) counts as two tricks.
+* Come (DC 15): The animal comes to the character, even if it normally would not.
+* Defend (DC 20): The animal defends the character (or is ready to defend if no threat is present). Can be directed to defend a specific other character.
+* Down (DC 15): The animal breaks off from combat or otherwise backs down.
+* Fetch (DC 15): The animal goes and gets something. Must point out a specific object, or the animal fetches a random object.
+* Guard (DC 20): The animal stays in place and prevents others from approaching.
+* Heel (DC 15): The animal follows the character closely, even to places where it normally wouldn't go.
+* Perform (DC 15): The animal does a variety of simple tricks such as sitting up, rolling over, and so on.
+* Seek (DC 15): The animal moves into an area and searches for something of interest, stopping and indicating the first thing of interest it finds. To understand it's looking for a specific object, the animal must make an Intelligence check (DC 10).
+* Stay (DC 15): The animal stays in place waiting for the character to return. It does not challenge other creatures that come by, though it still defends itself if needed.
+* Track (DC 20): The animal tracks the scent presented to it.
+* Work (DC 15): The animal pulls or pushes a medium or heavy load.
 
 Train an Animal: Rather than teaching individual tricks, the character can train an animal for a general purpose — a preselected set of known tricks that fit into a common scheme. An animal can be trained for one general purpose only.
 
-    Combat Riding (DC 20, 6 weeks): Knows Attack, Come, Defend, Down, Guard, and Heel. Can be "upgraded" from Riding by spending 3 weeks and making a Handle Animal check (DC 20).
-    Fighting (DC 20, 3 weeks): Knows Attack, Down, and Stay.
-    Guarding (DC 20, 4 weeks): Knows Attack, Defend, Down, and Guard.
-    Laboring (DC 15, 2 weeks): Knows Come and Work.
-    Hunting (DC 20, 6 weeks): Knows Attack, Down, Fetch, Heel, Seek, and Track.
-    Performing (DC 15, 4 weeks): Knows Come, Fetch, Heel, Perform, and Stay.
-    Riding (DC 15, 3 weeks): Knows Come, Heel, and Stay.
+* Combat Riding (DC 20, 6 weeks): Knows Attack, Come, Defend, Down, Guard, and Heel. Can be "upgraded" from Riding by spending 3 weeks and making a Handle Animal check (DC 20).
+* Fighting (DC 20, 3 weeks): Knows Attack, Down, and Stay.
+* Guarding (DC 20, 4 weeks): Knows Attack, Defend, Down, and Guard.
+* Laboring (DC 15, 2 weeks): Knows Come and Work.
+* Hunting (DC 20, 6 weeks): Knows Attack, Down, Fetch, Heel, Seek, and Track.
+* Performing (DC 15, 4 weeks): Knows Come, Fetch, Heel, Perform, and Stay.
+* Riding (DC 15, 3 weeks): Knows Come, Heel, and Stay.
 
 Try Again?: Yes.
 
@@ -763,8 +756,7 @@ Special: A character can take 10 or take 20 when handling animals. An untrained 
 
 Time: See above. Teaching or training an animal takes a number of days (3 hours per day is sufficient; days must be consecutive).
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Hide
+## Hide
 
 key ability: dex
 
@@ -797,8 +789,7 @@ Special: A character can take 10 when making a Hide check, but can't take 20. A 
 
 Time: A Hide check is an attack action.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Intimidate
+## Intimidate
 
 key ability: cha
 
@@ -814,8 +805,7 @@ Special: A character can take 10 when making an Intimidate check, but can't take
 
 Time: An Intimidate check is a full-round action.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Investigate
+## Investigate
 
 key ability: int
 
@@ -843,8 +833,7 @@ Special: A character can take 10 when making an Investigate check, but cannot ta
 
 Time: Analyzing a clue is a full-round action. Collecting evidence generally takes 1d4 minutes per object.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Jump
+## Jump
 
 key ability: str
 
@@ -899,8 +888,7 @@ Special: Effects that increase a character's speed also increase jumping distanc
 
 Time: Using Jump is either a move action or a full-round action, depending on whether the character starts and completes the jump during a single move action or a full-round action.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Listen
+## Listen
 
 key ability: wis
 
@@ -931,8 +919,7 @@ Special: When several characters are listening to the same thing, the GM can mak
 
 Time: A Listen check is either a reaction (if called for by the GM) or a move action (if the character actively tries to hear something).
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Move Silently
+## Move Silently
 
 key ability: dex
 
@@ -946,8 +933,7 @@ Special: A character can take 10 when making a Move Silently check, but can't ta
 
 Time: Move Silently is a move action.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Technology
+## Technology
 
 key ability: int
 
@@ -970,8 +956,7 @@ Alien weapon or nanotechnology 	25
 Alien artifact 	30
 Each step in Progress Level (up or down) 	+5
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Navigate
+## Navigate
 
 key ability: int
 
@@ -981,8 +966,7 @@ Check: The rules for plotting a course over a great distance work as described i
 
 Time: Plotting a course is a full-round action.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Perform
+## Perform
 
 key ability: cha
 
@@ -992,14 +976,14 @@ Check: The character is accomplished in some type of artistic expression and kno
 
 The eight Perform categories:
 
-    Act: Drama, comedy, or action-oriented roles.
-    Dance: Rhythmic and patterned bodily movements to music.
-    Keyboards: Piano, organ, synthesizer, and similar keyboard instruments.
-    Percussion Instruments: Drums, cymbals, triangle, xylophone, tambourine, etc.
-    Sing: Musical tones produced with the voice.
-    Stand-Up: Stand-up comedy performed before an audience.
-    Stringed Instruments: Banjo, guitar, harp, lute, sitar, violin, etc.
-    Wind Instruments: Flute, bugle, trumpet, tuba, bagpipes, trombone, etc.
+* Act: Drama, comedy, or action-oriented roles.
+* Dance: Rhythmic and patterned bodily movements to music.
+* Keyboards: Piano, organ, synthesizer, and similar keyboard instruments.
+* Percussion Instruments: Drums, cymbals, triangle, xylophone, tambourine, etc.
+* Sing: Musical tones produced with the voice.
+* Stand-Up: Stand-up comedy performed before an audience.
+* Stringed Instruments: Banjo, guitar, harp, lute, sitar, violin, etc.
+* Wind Instruments: Flute, bugle, trumpet, tuba, bagpipes, trombone, etc.
 
 Result 	Performance
 10 	Amateur performance. Audience may appreciate the performance, but isn't impressed.
@@ -1014,8 +998,7 @@ Special: A character can take 10 when making a Perform check, but can't take 20.
 
 Time: A Perform check usually requires at least several minutes to an hour or more.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Pilot
+## Pilot
 
 key ability: dex
 
@@ -1025,8 +1008,7 @@ Check: Unless you have the Starship Operation feat (page 14), you take a –4 pe
 
 Special: For modern-day (PL 5) spacecraft such as the space shuttle, the Aircraft Operation (spacecraft) is sufficient to negate the –4 penalty on Pilot checks; however, this feat cannot negate the penalty as it applies to PL 6 or higher spacecraft.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Profession
+## Profession
 
 key ability: wis
 
@@ -1042,8 +1024,7 @@ Ranks 	Wealth Bonus Increase
 
 Special: If the GM deems it appropriate, a character can add their Profession modifier when making a Reputation check to deal with a work- or career-related situation. Every time a character takes the Windfall feat, they get a cumulative +1 bonus on all Profession checks.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Read/Write Language
+## Read/Write Language
 
 key ability: none
 
@@ -1051,39 +1032,38 @@ trained only
 
 The Read/Write Language skill doesn't work like a standard skill.
 
-    A character automatically knows how to read and write their native language; no ranks are needed.
-    Each additional language costs 1 rank. When a character adds a rank to Read/Write Language, they choose a new language they can read and write.
-    A character never makes Read/Write Language checks. A character either knows how to read and write a specific language or doesn't.
-    To speak a language the character can read and write, the character must also take the Speak Language skill for that language.
-    A character can choose any language, modern or ancient. The GM might determine that a character can't learn a specific language due to campaign circumstances.
+* A character automatically knows how to read and write their native language; no ranks are needed.
+* Each additional language costs 1 rank. When a character adds a rank to Read/Write Language, they choose a new language they can read and write.
+* A character never makes Read/Write Language checks. A character either knows how to read and write a specific language or doesn't.
+* To speak a language the character can read and write, the character must also take the Speak Language skill for that language.
+* A character can choose any language, modern or ancient. The GM might determine that a character can't learn a specific language due to campaign circumstances.
 
 Language Groups: The following are some language groups, relevant to the Smart hero's Linguist talent.
 
-    Algic: Algonkin, Arapaho, Blackfoot, Cheyenne, Shawnee
-    Armenian: Armenian
-    Athabascan: Apache, Chipewyan, Navaho
-    Attic: Ancient Greek*, Greek
-    Baltic: Latvian, Lithuanian
-    Celtic: Gaelic (Irish), Gaelic (Scots), Welsh
-    Chinese: Cantonese, Mandarin
-    Finno-Lappic: Estonian, Finnish, Lapp
-    Germanic: Afrikaans, Danish, Dutch, English, Flemish, German, Icelandic, Norwegian, Swedish, Yiddish
-    Hamo-Semitic: Coptic*, Middle Egyptian*
-    Indic: Hindi, Punjabi, Sanskrit*, Urdu
-    Iranian: Farsi, Pashto
-    Japanese: Japanese
-    Korean: Korean
-    Romance: French, Italian, Latin*, Portuguese, Romanian, Spanish
-    Semitic: Akkadian (aka Babylonian)*, Ancient Hebrew*, Arabic, Aramaic*, Hebrew
-    Slavic: Belorussian, Bulgarian, Czech, Polish, Russian, Serbo-Croatian, Slovak, Ukrainian
-    Tibeto-Burman: Burmese, Sherpa, Tibetan
-    Turkic: Azerbaijani, Turkish, Uzbek
-    Ugric: Hungarian (aka Magyar)
+* Algic: Algonkin, Arapaho, Blackfoot, Cheyenne, Shawnee
+* Armenian: Armenian
+* Athabascan: Apache, Chipewyan, Navaho
+* Attic: Ancient Greek*, Greek
+* Baltic: Latvian, Lithuanian
+* Celtic: Gaelic (Irish), Gaelic (Scots), Welsh
+* Chinese: Cantonese, Mandarin
+* Finno-Lappic: Estonian, Finnish, Lapp
+* Germanic: Afrikaans, Danish, Dutch, English, Flemish, German, Icelandic, Norwegian, Swedish, Yiddish
+* Hamo-Semitic: Coptic*, Middle Egyptian*
+* Indic: Hindi, Punjabi, Sanskrit*, Urdu
+* Iranian: Farsi, Pashto
+* Japanese: Japanese
+* Korean: Korean
+* Romance: French, Italian, Latin*, Portuguese, Romanian, Spanish
+* Semitic: Akkadian (aka Babylonian)*, Ancient Hebrew*, Arabic, Aramaic*, Hebrew
+* Slavic: Belorussian, Bulgarian, Czech, Polish, Russian, Serbo-Croatian, Slovak, Ukrainian
+* Tibeto-Burman: Burmese, Sherpa, Tibetan
+* Turkic: Azerbaijani, Turkish, Uzbek
+* Ugric: Hungarian (aka Magyar)
 
 *This is an ancient language, spoken only by scholars or in isolated corners of the world.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Repair
+## Repair
 
 key ability: int
 
@@ -1097,8 +1077,7 @@ This skill may also be used to transplant the “brain” of a destroyed robot i
 
 Special: A vehicle, starship, cybernetic attachment, mecha, robot, or other construct that is reduced to 0 hp cannot be repaired. It can be salvaged for parts, however (see the Salvage feat description).
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Research
+## Research
 
 key ability: int
 
@@ -1114,8 +1093,7 @@ Special: A character can take 10 or take 20 on a Research check. A character wit
 
 Time: A Research check takes 1d4 hours.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Ride
+## Ride
 
 key ability: dex
 
@@ -1123,13 +1101,13 @@ Animals ill suited as mounts provide a -2 penalty on their rider's Ride check.
 
 Check: Typical riding actions don't require checks. A character can saddle, mount, ride, and dismount without a problem. Mounting or dismounting is a move action. Some tasks, such as those undertaken in combat or other extreme circumstances, require checks. Trick riding or asking the animal to perform an unusual technique also requires a check.
 
-    Guide with Knees (DC 5): React instantly to guide the mount with knees so both hands can be used. Make the check at the start of the character's round. If failed, the character can only use one hand this round.
-    Stay in Saddle (DC 5): React instantly to avoid falling when the mount rears or bolts unexpectedly or when the character takes damage.
-    Fight while Mounted (DC 20): While in combat, control a mount not trained in combat riding. If successful, uses only a move action and the character can use an attack action for something else. If failed, can do nothing else that round. If failed by more than 5, loses control of the animal. For animals trained in combat riding, no check is needed — use a move action to have the animal perform a trick.
-    Cover (DC 15): Drop down and hang alongside the mount, using it as one-half cover. Can't attack while doing this.
-    Soft Fall (DC 15): React when falling off a mount to try to avoid damage. If failed, takes 1d6 points of falling damage.
-    Leap (DC 15): Get the mount to leap obstacles as part of its movement. Use the character's Ride modifier or the mount's Jump modifier (whichever is lower) when the mount makes its Jump check.
-    Fast Mount or Dismount (DC 20; armor penalty applies): Mount or dismount as a free action. If failed, mounting or dismounting is a move action.
+* Guide with Knees (DC 5): React instantly to guide the mount with knees so both hands can be used. Make the check at the start of the character's round. If failed, the character can only use one hand this round.
+* Stay in Saddle (DC 5): React instantly to avoid falling when the mount rears or bolts unexpectedly or when the character takes damage.
+* Fight while Mounted (DC 20): While in combat, control a mount not trained in combat riding. If successful, uses only a move action and the character can use an attack action for something else. If failed, can do nothing else that round. If failed by more than 5, loses control of the animal. For animals trained in combat riding, no check is needed — use a move action to have the animal perform a trick.
+* Cover (DC 15): Drop down and hang alongside the mount, using it as one-half cover. Can't attack while doing this.
+* Soft Fall (DC 15): React when falling off a mount to try to avoid damage. If failed, takes 1d6 points of falling damage.
+* Leap (DC 15): Get the mount to leap obstacles as part of its movement. Use the character's Ride modifier or the mount's Jump modifier (whichever is lower) when the mount makes its Jump check.
+* Fast Mount or Dismount (DC 20; armor penalty applies): Mount or dismount as a free action. If failed, mounting or dismounting is a move action.
 
 Try Again?: Varies. Failing certain checks (such as Stay in Saddle) may result in falling, making a retry impossible.
 
@@ -1137,8 +1115,7 @@ Special: If the character is riding bareback, they take a -5 penalty on Ride che
 
 Time: Ride is a move action, except when otherwise noted for special tasks listed above.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Search
+## Search
 
 key ability: int
 
@@ -1156,8 +1133,7 @@ Special: A character can take 10 or take 20 when making a Search check. A charac
 
 Time: A Search check is a full-round action.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Sense Motive
+## Sense Motive
 
 key ability: wis
 
@@ -1173,8 +1149,7 @@ Special: A character can take 10 when making a Sense Motive check, but can't tak
 
 Time: A Sense Motive check may be made as a reaction to another character's Bluff check. Using Sense Motive to get a sense of someone's trustworthiness takes at least 1 minute.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Sleight of Hand
+## Sleight of Hand
 
 key ability: dex
 
@@ -1196,8 +1171,7 @@ Special: A character can take 10 when making a Sleight of Hand check, but can't 
 
 Time: A Sleight of Hand check is an attack action.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Speak Language
+## Speak Language
 
 key ability: none
 
@@ -1205,14 +1179,13 @@ trained only
 
 The Speak Language skill doesn't work like a standard skill.
 
-    A character automatically knows how to speak their native language; no ranks are needed.
-    Each additional language costs 1 rank. When a character adds a rank to Speak Language, they choose a new language they can speak.
-    A character never makes Speak Language checks. A character either knows how to speak and understand a specific language or doesn't.
-    To be able to read and write a language the character can speak, they must also take the Read/Write Language skill for that language.
-    A character can choose any language, modern or ancient. (See the language groups listed under Read/Write Language.) The GM might determine that a character can't learn a specific language due to campaign circumstances.
+* A character automatically knows how to speak their native language; no ranks are needed.
+* Each additional language costs 1 rank. When a character adds a rank to Speak Language, they choose a new language they can speak.
+* A character never makes Speak Language checks. A character either knows how to speak and understand a specific language or doesn't.
+* To be able to read and write a language the character can speak, they must also take the Read/Write Language skill for that language.
+* A character can choose any language, modern or ancient. (See the language groups listed under Read/Write Language.) The GM might determine that a character can't learn a specific language due to campaign circumstances.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Spot
+## Spot
 
 key ability: wis
 
@@ -1228,8 +1201,7 @@ Special: A character can take 10 or take 20 when making a Spot check. A characte
 
 Time: A Spot check is either a reaction (if called for by the GM) or a full-round action (if the character actively tries to notice something).
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Survival
+## Survival
 
 key ability: wis
 
@@ -1247,8 +1219,7 @@ Special: A character can take 10 when making a Survival check. A character can t
 
 Time: Basic Survival checks occur each day in the wilderness or whenever a hazard presents itself. When using Survival with the Track feat, checks are made according to distance as described in the Track feat.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Swim
+## Swim
 
 key ability: str
 
@@ -1259,6 +1230,7 @@ Check: A successful Swim check allows a character to swim one-quarter their spee
 If the character is underwater (from failing a Swim check or intentionally swimming underwater), the character must hold their breath. A character can hold their breath for a number of rounds equal to their Constitution score, but only if they do nothing but take move actions or free actions. If the character takes an attack action or a full-round action, the remaining duration is halved. After that period, the character must make a Constitution check (DC 10) every round to continue holding their breath, with the DC increasing by 1 each round. If the check fails, the character begins to drown.
 
 The DC for the Swim check depends on the water:
+
 Water 	DC
 Calm water 	10
 Rough water 	15
@@ -1272,8 +1244,7 @@ Special: A character takes a penalty of -1 for every 5 pounds of gear they carry
 
 Time: A Swim check is either a move action or a full-round action, as described above.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Treat Injury
+## Treat Injury
 
 key ability: wis
 
@@ -1285,8 +1256,7 @@ Performing surgery on creatures of a type different from your own carries a –8
 
 Special: The Treat Injury skill cannot be used on nonliving or inorganic creatures, such as constructs or undead.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Tumble
+## Tumble
 
 key ability: dex
 
@@ -1307,5 +1277,3 @@ Try Again?: No.
 Special: A character with 5 or more ranks in Tumble gains a +3 dodge bonus to Defense (instead of the normal +2) when fighting defensively. A character with the Acrobatic feat and at least 1 rank in this skill gets a +2 bonus on all Tumble checks. 5+ ranks in Tumble provide a +2 synergy bonus on Jump checks.
 
 Time: A character can try to reduce damage from a fall as a reaction once per fall. A character can attempt to tumble as a free action that must be performed as part of a move action.
-
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
