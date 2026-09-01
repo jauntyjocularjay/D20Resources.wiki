@@ -2,21 +2,21 @@ Skills are presented in alphabetical order, in the following format. Entries tha
 
 The skill name line and the line beneath it include the following information:
 
-Key Ability: The abbreviation for the ability whose modifier applies to the skill check. Exceptions: Speak Language and Read/Write Language have 'None' given as their key ability because the use of these skills never requires a check.
+**Key Ability**: The abbreviation for the ability whose modifier applies to the skill check. Exceptions: Speak Language and Read/Write Language have 'None' given as their key ability because the use of these skills never requires a check.
 
-Trained Only: If 'Trained Only' appears on the line beneath the skill name, a character must have at least 1 rank in the skill to use it. If 'Trained Only' is omitted, the skill can be used untrained. If any particular notes apply to trained or untrained use, they are covered in the Special section (see below).
+**Trained Only**: If 'Trained Only' appears on the line beneath the skill name, a character must have at least 1 rank in the skill to use it. If 'Trained Only' is omitted, the skill can be used untrained. If any particular notes apply to trained or untrained use, they are covered in the Special section (see below).
 
-armor penalty: If 'armor penalty' appears on the line beneath the skill name, apply the armor penalty for the armor the character is wearing to checks involving this skill.
+**armor penalty**: If 'armor penalty' appears on the line beneath the skill name, apply the armor penalty for the armor the character is wearing to checks involving this skill.
 
-Check: What a character can do with a successful skill check, and the check's DC.
+**Check**: What a character can do with a successful skill check, and the check's DC.
 
-Try Again?: Any conditions that apply to repeated attempts to use the skill for a particular purpose. If this entry is omitted, the skill check can be tried again without any inherent penalty other than taking additional time.
+**Try Again?**: Any conditions that apply to repeated attempts to use the skill for a particular purpose. If this entry is omitted, the skill check can be tried again without any inherent penalty other than taking additional time.
 
-Special: Any particular notes that apply, such as whether a character can take 10 or take 20 when using the skill.
+**Special**: Any particular notes that apply, such as whether a character can take 10 or take 20 when using the skill.
 
-Untrained: Any details about using a skill untrained. If this entry doesn't appear, it means the skill works the same even when used untrained, or that an untrained character can't make checks with this skill (true for skills that are designated 'Trained Only').
+**Untrained**: Any details about using a skill untrained. If this entry doesn't appear, it means the skill works the same even when used untrained, or that an untrained character can't make checks with this skill (true for skills that are designated 'Trained Only').
 
-Time: How much time it takes to make a check with this skill.
+**Time**: How much time it takes to make a check with this skill.
 
 # Skill Basics
 
@@ -31,13 +31,9 @@ At each level, a character gains skill points based on class and Intelligence mo
 
 ## Using Skills
 
-Skill check formula:
+**Skill check formula**: `1d20 + skill modifier`
 
-1d20 + skill modifier
-
-Skill modifier formula:
-
-skill ranks + key ability modifier + miscellaneous modifiers
+**Skill modifier formula**: `skill ranks + key ability modifier + miscellaneous modifiers`
 
 * Skill ranks: Training invested in the skill.
 * Key ability modifier: Ability tied to that skill.
