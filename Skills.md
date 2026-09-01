@@ -91,9 +91,9 @@ Table of Contents
     [Treat Injury](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#treat-injury)
     [Tumble](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#tumble)
 
-Skill Basics
+# Skill Basics
 
-Getting Skills
+## Getting Skills
 
 At each level, a character gains skill points based on class and Intelligence modifier.
 
@@ -119,8 +119,7 @@ skill ranks + key ability modifier + miscellaneous modifiers
 
 Some skills can be used untrained; others require training.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Acquiring Skill Ranks
+## Acquiring Skill Ranks
 
 Ranks represent practice and training in a skill.
 
@@ -128,8 +127,9 @@ Ranks represent practice and training in a skill.
     A 20th-level character can reach very high ranks in class skills.
     The GM can limit what can be learned in specific campaign circumstances.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Skill Points per Level
+
+## Skill Points per Level
+
 Class 	1st Level Skill Points 	Higher Level Skill Points
 Strong 	(3 + Int modifier) x 4 	3 + Int modifier
 Fast 	(5 + Int modifier) x 4 	5 + Int modifier
@@ -138,13 +138,12 @@ Smart 	(9 + Int modifier) x 4 	9 + Int modifier
 Dedicated 	(5 + Int modifier) x 4 	5 + Int modifier
 Charismatic 	(7 + Int modifier) x 4 	7 + Int modifier
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Skill Checks
+
+## Skill Checks
 
 Natural 20 is not an automatic success for skill checks. Natural 1 is not an automatic failure for skill checks.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Difficulty Class
+## Difficulty Class
 
 A skill check often targets a Difficulty Class (DC) set by the GM.
 Difficulty (DC) 	Example
@@ -158,8 +157,7 @@ Heroic (30) 	Leap a very wide chasm
 Superheroic (35) 	Convince skeptical guards with little evidence
 Nearly impossible (40) 	Track an expert target through severe conditions
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Opposed Checks
+## Opposed Checks
 
 Some checks are opposed by another check result.
 
@@ -177,8 +175,7 @@ Impersonate someone 	Disguise 	Spot
 Pickpocket 	Sleight of Hand 	Spot
 Forge identity documents 	Forgery 	Forgery
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Trying Again
+## Trying Again
 
 Whether retry is allowed depends on each skill's description.
 
@@ -186,8 +183,7 @@ Whether retry is allowed depends on each skill's description.
     Some have consequences that limit retries.
     If failure has no penalty, taking 20 is usually possible.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Untrained Skill Checks
+## Untrained Skill Checks
 
 If you have 0 ranks, you can still attempt many skills.
 
@@ -196,8 +192,7 @@ If you have 0 ranks, you can still attempt many skills.
     You still add ability and other applicable modifiers.
     Some skills require training and cannot be used untrained.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Favorable and Unfavorable Conditions
+## Favorable and Unfavorable Conditions
 
 The GM can represent circumstances by adjusting modifiers or DCs:
 
@@ -208,15 +203,13 @@ The GM can represent circumstances by adjusting modifiers or DCs:
 
 Modifier changes and DC changes can yield similar math, but represent different fiction and constraints.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Time and Skill Checks
+## Time and Skill Checks
 
 Skill use can take no time, one action, multiple rounds, or longer depending on the skill.
 
 Using concentration-heavy skills in close combat can provoke attacks of opportunity.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Tools
+## Tools
 
 Some uses require tools.
 
@@ -224,8 +217,7 @@ Some uses require tools.
     Improvised tools (if GM allows): often reduce penalty to -2.
     Building improvised tools may take minutes to hours and can require checks.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Checks without Rolls
+## Checks without Rolls
 
 When pressure and randomness are low, characters may use static outcomes.
 Taking 10
@@ -243,8 +235,7 @@ If there is enough time, no threats/distractions, and no penalty for failure, a 
     Represents repeated attempts until success.
     Takes 20x normal time.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Aiding Another
+## Aiding Another
 
 Characters can cooperate on one character's attempt.
 
@@ -254,13 +245,11 @@ Characters can cooperate on one character's attempt.
     You cannot take 10 on aid another.
     GM can cap number of helpers based on situation.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Skill Synergy
+## Skill Synergy
 
 If a character has at least 5 ranks in a related skill, the GM may grant a +2 synergy bonus on certain checks where the skills logically complement each other.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Ability Checks
+## Ability Checks
 
 If no skill applies, make an ability check:
 
@@ -277,8 +266,7 @@ Solve a maze 	Intelligence
 Recognize someone seen before 	Wisdom
 Get noticed in a crowd 	Charisma
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Modifier Types and Stacking
+## Modifier Types and Stacking
 
 Bonuses with the same specific type usually do not stack; use the best one.
 
@@ -289,8 +277,7 @@ Bonuses with the same specific type usually do not stack; use the best one.
 
 Common non-stacking bonus types include competence, cover, equipment, morale, natural armor, and size. Campaigns with supernatural effects may also include other non-stacking types such as deflection, enhancement, insight, luck, resistance, and sacred/profane.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Balance
+## Balance
 
 key ability: dex
 
@@ -314,8 +301,7 @@ Special: A character can take 10 when making a Balance check, but can't take 20.
 
 Time: Balancing while moving half speed is a move action. Accelerated movement (full speed) is also a move action.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Bluff
+## Bluff
 
 key ability: cha
 
@@ -329,8 +315,7 @@ Using Bluff as a feint in starship combat is an attack action.
 
 Special: If you have the Starship Feint feat, you gain a +2 bonus on Bluff checks when using the skill to feint in starship combat.
 
-[Return to Table of Contents](https://github.com/jauntyjocularjay/D20Resources/blob/master/Skills.md#table-of-contents)
-Climb
+## Climb
 
 key ability: str
 
