@@ -1,10 +1,10 @@
-D20 Resources Preservation
+# D20 Resources Preservation
 
 D20 Resources preservation is a porting over and update of the D20 Resources site. I want to keep it alive and keep it as a living project with future updates. I am converting the HTML files preserved in the [Internet Archive](https://web.archive.org/web/20260000000000*/http://www.d20resources.com/) with some changes to streamline organization and additions on a per-mythos basis.
 
-Brendan's Note
+# Brendan's Note
 
-d20resources.com was created with the idea of making playing d20 games easier. There are tons of incredible rpg books available for reference; I should know, I (like many of you I would assume) have shelves full of them. The problem is that with all of this reference material, sometimes it's simply too cumbersome to have every book on hand and available when I just need a quick rule fast. Short of memorizing page numbers, I needed a better way to look up rules and stats so that my players didn't have to wait for me to find something common.
+`d20resources.com` was created with the idea of making playing d20 games easier. There are tons of incredible rpg books available for reference; I should know, I (like many of you I would assume) have shelves full of them. The problem is that with all of this reference material, sometimes it's simply too cumbersome to have every book on hand and available when I just need a quick rule fast. Short of memorizing page numbers, I needed a better way to look up rules and stats so that my players didn't have to wait for me to find something common.
 
 My solution is this website. Right now I'm beginning to run a d20 Modern campaign via webcam so I'm constantly in front of my computer. Because of that, I've rebuilt the Modern d20 System Reference Documentation as a series of web pages, utilizing indexing and cross-linking that a book simply can't provide. Thanks to the OGL, the central game engine is available to be used in just such a way. This site will in no way substitute the complete text of any of the actual books, but for looking up a spell or a weapon it does well in a pinch. I'm making this tool public as a way of giving back to a community that I've had the fortune of being a part of for nearly 20 years.
 
