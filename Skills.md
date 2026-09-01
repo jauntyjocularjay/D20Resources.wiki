@@ -1,6 +1,33 @@
-## Skill Basics
+Skills are presented in alphabetical order, in the following format. Entries that do not apply to a particular skill are omitted in that skill's description.
 
-### Getting Skills
+Skill Description Format
+
+- Skill Name Header
+- Key Ability _Trained Only_
+- armor penalty
+
+**The skill name line and the line beneath it include the following information:**
+
+**Key Ability:** The abbreviation for the ability whose modifier applies to the skill check. Exceptions: Speak Language and Read/Write Language have 'None' given as their key ability because the use of these skills never requires a check.
+
+**Trained Only:** If 'Trained Only' appears on the line beneath the skill name, a character must have at least 1 rank in the skill to use it. If 'Trained Only' is omitted, the skill can be used untrained. If any particular notes apply to trained or untrained use, they are covered in the Special section (see below).
+
+**armor penalty:** If 'armor penalty' appears on the line beneath the skill name, apply the
+armor penalty for the armor the character is wearing to checks involving this skill.
+
+**Check:** What a character can do with a successful skill check, and the check's DC.
+
+**Try Again?:** Any conditions that apply to repeated attempts to use the skill for a particular purpose. If this entry is omitted, the skill check can be tried again without any inherent penalty other than taking additional time.
+
+**Special:** Any particular notes that apply, such as whether a character can take 10 or take 20 when using the skill.
+
+**Untrained:** Any details about using a skill untrained. If this entry doesn't appear, it means the skill works the same even when used untrained, or that an untrained character can't make checks with this skill (true for skills that are designated 'Trained Only').
+
+**Time:** How much time it takes to make a check with this skill.
+
+# Skill Basics
+
+## Getting Skills
 
 At each level, a character gains skill points based on class and Intelligence modifier.
 
@@ -9,9 +36,7 @@ At each level, a character gains skill points based on class and Intelligence mo
 - Max class-skill rank: character level + 3.
 - Max cross-class rank: one-half the class-skill maximum.
 
-[Return to Table of Contents](#table-of-contents)
-
-### Using Skills
+## Using Skills
 
 Skill check formula:
 
@@ -27,9 +52,7 @@ skill ranks + key ability modifier + miscellaneous modifiers
 
 Some skills can be used untrained; others require training.
 
-[Return to Table of Contents](#table-of-contents)
-
-### Acquiring Skill Ranks
+## Acquiring Skill Ranks
 
 Ranks represent practice and training in a skill.
 
@@ -37,9 +60,7 @@ Ranks represent practice and training in a skill.
 - A 20th-level character can reach very high ranks in class skills.
 - The GM can limit what can be learned in specific campaign circumstances.
 
-[Return to Table of Contents](#table-of-contents)
-
-### Skill Points per Level
+## Skill Points per Level
 
 | Class | 1st Level Skill Points | Higher Level Skill Points |
 | --- | --- | --- |
@@ -50,16 +71,12 @@ Ranks represent practice and training in a skill.
 | Dedicated | (5 + Int modifier) x 4 | 5 + Int modifier |
 | Charismatic | (7 + Int modifier) x 4 | 7 + Int modifier |
 
-[Return to Table of Contents](#table-of-contents)
-
-### Skill Checks
+## Skill Checks
 
 Natural 20 is not an automatic success for skill checks.
 Natural 1 is not an automatic failure for skill checks.
 
-[Return to Table of Contents](#table-of-contents)
-
-### Difficulty Class
+## Difficulty Class
 
 A skill check often targets a Difficulty Class (DC) set by the GM.
 
@@ -75,9 +92,7 @@ A skill check often targets a Difficulty Class (DC) set by the GM.
 | Superheroic (35) | Convince skeptical guards with little evidence |
 | Nearly impossible (40) | Track an expert target through severe conditions |
 
-[Return to Table of Contents](#table-of-contents)
-
-### Opposed Checks
+## Opposed Checks
 
 Some checks are opposed by another check result.
 
@@ -97,9 +112,7 @@ Example opposed tasks:
 | Pickpocket | Sleight of Hand | Spot |
 | Forge identity documents | Forgery | Forgery |
 
-[Return to Table of Contents](#table-of-contents)
-
-### Trying Again
+## Trying Again
 
 Whether retry is allowed depends on each skill's description.
 
@@ -107,9 +120,7 @@ Whether retry is allowed depends on each skill's description.
 - Some have consequences that limit retries.
 - If failure has no penalty, taking 20 is usually possible.
 
-[Return to Table of Contents](#table-of-contents)
-
-### Untrained Skill Checks
+## Untrained Skill Checks
 
 If you have 0 ranks, you can still attempt many skills.
 
@@ -118,9 +129,7 @@ If you have 0 ranks, you can still attempt many skills.
 - You still add ability and other applicable modifiers.
 - Some skills require training and cannot be used untrained.
 
-[Return to Table of Contents](#table-of-contents)
-
-### Favorable and Unfavorable Conditions
+## Favorable and Unfavorable Conditions
 
 The GM can represent circumstances by adjusting modifiers or DCs:
 
@@ -131,17 +140,13 @@ The GM can represent circumstances by adjusting modifiers or DCs:
 
 Modifier changes and DC changes can yield similar math, but represent different fiction and constraints.
 
-[Return to Table of Contents](#table-of-contents)
-
-### Time and Skill Checks
+## Time and Skill Checks
 
 Skill use can take no time, one action, multiple rounds, or longer depending on the skill.
 
 Using concentration-heavy skills in close combat can provoke attacks of opportunity.
 
-[Return to Table of Contents](#table-of-contents)
-
-### Tools
+## Tools
 
 Some uses require tools.
 
@@ -149,13 +154,11 @@ Some uses require tools.
 - Improvised tools (if GM allows): often reduce penalty to -2.
 - Building improvised tools may take minutes to hours and can require checks.
 
-[Return to Table of Contents](#table-of-contents)
-
-### Checks without Rolls
+## Checks without Rolls
 
 When pressure and randomness are low, characters may use static outcomes.
 
-#### Taking 10
+### Taking 10
 
 If not threatened or distracted, a character can treat the d20 roll as 10.
 
@@ -163,16 +166,14 @@ If not threatened or distracted, a character can treat the d20 roll as 10.
 - Usually not allowed when threatened/distracted.
 - Usually not allowed untrained (GM may allow exceptions for routine cases).
 
-#### Taking 20
+### Taking 20
 
 If there is enough time, no threats/distractions, and no penalty for failure, a character can treat the roll as 20.
 
 - Represents repeated attempts until success.
 - Takes 20x normal time.
 
-[Return to Table of Contents](#table-of-contents)
-
-### Aiding Another
+## Aiding Another
 
 Characters can cooperate on one character's attempt.
 
@@ -182,15 +183,13 @@ Characters can cooperate on one character's attempt.
 - You cannot take 10 on aid another.
 - GM can cap number of helpers based on situation.
 
-[Return to Table of Contents](#table-of-contents)
-
-### Skill Synergy
+## Skill Synergy
 
 If a character has at least 5 ranks in a related skill, the GM may grant a +2 synergy bonus on certain checks where the skills logically complement each other.
 
-[Return to Table of Contents](#table-of-contents)
+---
 
-### Ability Checks
+## Ability Checks
 
 If no skill applies, make an ability check:
 
@@ -209,9 +208,9 @@ Example ability checks:
 | Recognize someone seen before | Wisdom |
 | Get noticed in a crowd | Charisma |
 
-[Return to Table of Contents](#table-of-contents)
+---
 
-### Modifier Types and Stacking
+## Modifier Types and Stacking
 
 Bonuses with the same specific type usually do not stack; use the best one.
 
