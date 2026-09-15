@@ -37,7 +37,7 @@
 
 ## Hunter's Orbit
 
-![Hunter's Orbit](./hunters-orbit.png)
+![Hunter's Orbit](./images/hunters-orbit.png)
 
 The **Hunter's Orbit** or *Yautja smart-flail* is an Elite-grade pred-tech flail built around mathematical control of momentum. Its bio-mask interface calculates the striking head's velocity, rebound angle, tether tension, and return path in real time.
 
@@ -259,7 +259,7 @@ Whenever an untrained wielder rolls a natural 1, they must make a **Reflex save,
 
 ## Tri-Fang
 
-![Tri-Fang](./tri-fang.png)
+![Tri-Fang](./images/tri-fang.png)
 
 The **Tri-Fang** or *Yautja plasma scattergun* fires three synchronized plasma bursts with every pull of the trigger. Rotating the forward emitter assembly changes how those bursts are arranged: vertically stacked for penetration, horizontally aligned for sweeping fire, or grouped into the iconic triangular Yautja targeting pattern.
 
@@ -475,7 +475,7 @@ Yautja bio-masks, compatible human targeting visors, and properly interfaced syn
 
 ## Tri-Talon
 
-![Tri-Talon](./tri-talon.png)
+![Tri-Talon](./images/tri-talon.png)
 
 The **Tri-Talon** or *Tri-Fang-pattern Yautja plasma pistol* compresses the Tri-Fang scattergun's rotating three-emitter system into a heavy one-handed sidearm. It retains the original weapon's Vertical, Horizontal, and Cluster settings, firing three synchronized plasma bursts with every trigger pull.
 
